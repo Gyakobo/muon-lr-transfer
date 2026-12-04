@@ -39,12 +39,28 @@ def run_id_of(cfg):
     return cfg.get("run_id") or f"{cfg['opt']}_w{cfg['width']}_lr{cfg['lr']:.3e}_s{cfg['seed']}"
 
 
+# Where to look for an existing TinyStories tokenisation (GPT-2 BPE, uint16, EOT between stories)
+# when data_dir has none: $MUON_DATA_DIR, then the sibling repos that already made one.
+DATA_FALLBACKS = [os.environ.get("MUON_DATA_DIR", ""), "../wsd-replication/data", "../loss-curve-laws/data"]
+
+
+def resolve_data_dir(data_dir):
+    here = os.path.dirname(os.path.abspath(__file__))
+    for d in [data_dir] + DATA_FALLBACKS:
+        if not d:
+            continue
+        d = d if os.path.isabs(d) else os.path.join(here, d)
+        if all(os.path.exists(os.path.join(d, f"{s}.bin")) for s in ("train", "val")):
+            return os.path.normpath(d)
+    raise FileNotFoundError(f"no train.bin/val.bin in {data_dir} or {DATA_FALLBACKS}: "
+                            "set MUON_DATA_DIR or run prepare_data.py")
+
+
 class Batches:
     def __init__(self, data_dir, seq_len, batch_size, device, seed):
+        data_dir = resolve_data_dir(data_dir)
+        print(f"[data] {data_dir}")
         self.paths = {s: os.path.join(data_dir, f"{s}.bin") for s in ("train", "val")}
-        for p in self.paths.values():
-            if not os.path.exists(p):
-                raise FileNotFoundError(f"{p} missing - run prepare_data.py first")
         self.T, self.B, self.device = seq_len, batch_size, device
         self.rng = np.random.default_rng(seed)
 

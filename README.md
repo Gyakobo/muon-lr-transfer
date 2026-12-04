@@ -37,7 +37,7 @@ step for step where that exists (PyTorch ≥ 2.9 or so).
 ```bash
 pip install -r requirements.txt
 python tests/test_muon.py                      # unit tests (CPU, seconds)
-python prepare_data.py                         # TinyStories -> data/tinystories/{train,val}.bin
+python prepare_data.py                         # only if no existing tokenisation is found (see below)
 python sweep.py configs/0_smoke.yaml           # pipeline check, a few minutes on GPU
 python sweep.py configs/1_core.yaml            # main grid: 64 runs
 python analyze.py                              # tables -> analysis/, figures -> figures/
@@ -50,8 +50,9 @@ python analyze.py                              # final tables and figures
 - `python sweep.py <config> --list` shows what is done.
 - Out of memory at width 512: set `batch_size: 16` and `grad_accum: 2` in the config (same tokens/step).
 - `torch.compile` is on by default (CUDA only). On Windows, or if it errors, set `compile: false` in the config.
-- Already have TinyStories `.bin` files from wsd-replication / loss-curve-laws in the same format? Set
-  `data_dir` in the config instead of re-tokenising.
+- Data: if `data/tinystories/` has no `.bin` files, train.py uses `$MUON_DATA_DIR`, then
+  `../wsd-replication/data`, then `../loss-curve-laws/data` (same tokenisation: GPT-2 BPE, uint16, EOT
+  between stories). It prints the directory it used. Run `prepare_data.py` only if none exists.
 
 **Time budget.** Check the tok/s printed by the smoke run at width 512, then
 `total hours ≈ Σ over runs of 50M / tok_s / 3600`. The smaller widths are much faster than 512; the sweep
