@@ -14,6 +14,7 @@ import argparse
 import json
 import math
 import os
+import shutil
 import time
 
 import numpy as np
@@ -149,7 +150,12 @@ def main(cfg):
     n_params, n_nonemb = model.num_params(False), model.num_params(True)
     opts = build_optimizers(model, cfg, ns_dtype)
     hidden = model.param_groups()[0]
-    fwd = torch.compile(model) if (cfg["compile"] and device == "cuda") else model
+    use_compile = cfg["compile"] and device == "cuda"
+    if use_compile and not (os.environ.get("CC") or shutil.which("cc") or shutil.which("gcc")):
+        # torch.compile -> Triton needs a C compiler; without one every forward pass fails
+        print("[warn] no C compiler found (apt install build-essential): running without torch.compile")
+        use_compile = False
+    fwd = torch.compile(model) if use_compile else model
 
     data = Batches(cfg["data_dir"], cfg["seq_len"], cfg["batch_size"], device, cfg["seed"])
     val = data.val_set(cfg["eval_batches"])
@@ -210,7 +216,7 @@ def main(cfg):
 
     wall = time.time() - t0
     vals = [c["val"] for c in curve if c["val"] is not None and math.isfinite(c["val"])]
-    res = dict(run_id=rid, cfg=cfg, n_params=n_params, n_params_nonemb=n_nonemb, steps=total,
+    res = dict(run_id=rid, cfg=cfg, compiled=use_compile, n_params=n_params, n_params_nonemb=n_nonemb, steps=total,
                tokens_per_step=tok_per_step, diverged=diverged,
                final_val=(curve[-1]["val"] if not diverged else float("nan")),
                best_val=(min(vals) if vals else float("nan")),

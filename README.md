@@ -49,7 +49,9 @@ python analyze.py                              # final tables and figures
 - Sweeps are resumable: finished runs (`results/<run_id>.json`) are skipped, so stop and restart freely.
 - `python sweep.py <config> --list` shows what is done.
 - Out of memory at width 512: set `batch_size: 16` and `grad_accum: 2` in the config (same tokens/step).
-- `torch.compile` is on by default (CUDA only). On Windows, or if it errors, set `compile: false` in the config.
+- `torch.compile` is on by default (CUDA only) and needs a C compiler (`sudo apt install build-essential python3-dev`).
+  Without one, train.py warns and runs uncompiled. Keep the same setting for every run of the study
+  (each result records `compiled`).
 - Data: if `data/tinystories/` has no `.bin` files, train.py uses `$MUON_DATA_DIR`, then
   `../wsd-replication/data`, then `../loss-curve-laws/data` (same tokenisation: GPT-2 BPE, uint16, EOT
   between stories). It prints the directory it used. Run `prepare_data.py` only if none exists.
