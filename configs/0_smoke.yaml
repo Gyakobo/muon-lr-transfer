@@ -1,0 +1,14 @@
+# CPU/GPU pipeline check on whatever data_dir holds (synthetic is fine). Minutes, not hours.
+base:
+  tokens: 200000
+  seq_len: 128
+  batch_size: 8
+  n_layer: 2
+  eval_interval: 50
+  eval_batches: 4
+  out_dir: results_smoke
+grid:
+  opt: [adamw, muon]
+  width: [64, 128]
+  lr: [0.001953125, 0.0078125]
+  seed: [0]

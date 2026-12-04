@@ -1,0 +1,15 @@
+# Main experiment: same lr grid for both arms (Moonshot's rule claims Muon can reuse AdamW's lr).
+# 4 widths x 2 optimisers x 8 learning rates = 64 runs, one seed.
+# Grid: lr = 2^-11 ... 2^-4 (one-octave steps).
+base:
+  tokens: 50000000      # 50M tokens per run, same for every width
+  n_layer: 6
+  head_dim: 64          # heads = width / 64
+  seq_len: 512
+  batch_size: 32        # 16,384 tokens/step; if you run out of memory: batch_size 16 + grad_accum 2
+grid:
+  opt: [adamw, muon]
+  width: [128, 256, 384, 512]
+  lr: [0.00048828125, 0.0009765625, 0.001953125, 0.00390625,
+       0.0078125, 0.015625, 0.03125, 0.0625]
+  seed: [0]
