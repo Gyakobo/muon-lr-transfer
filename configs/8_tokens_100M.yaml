@@ -1,0 +1,25 @@
+# Round D: does each arm's optimal lr move with the training budget? 100M tokens (core: 50M) at widths 128
+# and 512, all three arms, full grids, one seed. The Keller arm's AdamW parts use the same per-width lr as
+# in the core sweep (128: 2^-6, 512: 2^-9). Analyse with analyze_tokens.py.
+base:
+  tokens: 100000000
+  n_layer: 6
+  head_dim: 64
+  seq_len: 512
+  batch_size: 32
+  out_dir: results_tokens_100M
+grid:
+- opt: [adamw, muon]
+  width: [128, 512]
+  lr: [0.00048828125, 0.0009765625, 0.001953125, 0.00390625, 0.0078125, 0.015625, 0.03125, 0.0625]
+  seed: [0]
+- opt: [muon_keller]
+  width: [128]
+  adamw_lr: [0.015625]
+  lr: [0.00390625, 0.0078125, 0.015625, 0.03125, 0.0625, 0.125, 0.25, 0.5]
+  seed: [0]
+- opt: [muon_keller]
+  width: [512]
+  adamw_lr: [0.001953125]
+  lr: [0.00390625, 0.0078125, 0.015625, 0.03125, 0.0625, 0.125, 0.25, 0.5]
+  seed: [0]

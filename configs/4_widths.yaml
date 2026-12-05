@@ -1,0 +1,20 @@
+# Round B: widen the width range from 4x (128-512) to 12x (64-768). AdamW and Muon-RMS on the full core grid;
+# the Keller arm and extra seeds for these widths are generated afterwards by make_followups.py.
+# Width 768 uses micro-batches of 16 with 2-step accumulation (same 16,384 tokens/step) to fit in 8 GB.
+base:
+  tokens: 50000000
+  n_layer: 6
+  head_dim: 64
+  seq_len: 512
+  batch_size: 32
+grid:
+- opt: [adamw, muon]
+  width: [64]
+  lr: [0.00048828125, 0.0009765625, 0.001953125, 0.00390625, 0.0078125, 0.015625, 0.03125, 0.0625]
+  seed: [0]
+- opt: [adamw, muon]
+  width: [768]
+  batch_size: [16]
+  grad_accum: [2]
+  lr: [0.00048828125, 0.0009765625, 0.001953125, 0.00390625, 0.0078125, 0.015625, 0.03125, 0.0625]
+  seed: [0]

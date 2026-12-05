@@ -1,0 +1,17 @@
+# Round C: is the Keller arm's flat optimum a property of its hidden-matrix scaling, or of the per-width
+# embedding lr it inherited from AdamW? Same grid, but the AdamW parts use ONE lr (2^-8) at every width.
+# Separate out_dir: run ids do not include adamw_lr. Analyse with:
+#   python analyze.py --results results_keller_fixed_emb --out analysis_keller_fixed_emb --figs figures_keller_fixed_emb
+base:
+  tokens: 50000000
+  n_layer: 6
+  head_dim: 64
+  seq_len: 512
+  batch_size: 32
+  adamw_lr: 0.00390625
+  out_dir: results_keller_fixed_emb
+grid:
+  opt: [muon_keller]
+  width: [128, 256, 384, 512]
+  lr: [0.00390625, 0.0078125, 0.015625, 0.03125, 0.0625, 0.125, 0.25, 0.5]
+  seed: [0]
