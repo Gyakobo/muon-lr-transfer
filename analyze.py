@@ -81,8 +81,25 @@ def basin_octaves(x, y, best, tol):
     return hi - lo
 
 
-def summarise(df, tol=0.01):
+# A run above its optimum's lr that ends > FAIL_MARGIN nats above the best loss at that width (either
+# optimiser): training went unstable and never recovered (slow low-lr runs are not counted)
+FAIL_MARGIN = 0.5
+
+
+def update_rms(results_dir):
+    """Median hidden-matrix update RMS / lr per run, ignoring the first fifth of training (warm-up)."""
+    out = {}
+    for (opt, w, lr, seed), r in curves(results_dir).items():
+        u = r.get("update_rms") or []
+        if u:
+            out[(opt, w, lr, seed)] = float(np.median([x["median"] for x in u[len(u) // 5:]]))
+    return out
+
+
+def summarise(df, tol=0.01, results_dir=None):
     m = mean_over_seeds(df)
+    best_w = m.groupby("width").loss.min()
+    rms = update_rms(results_dir) if results_dir else {}
     rows = []
     for (opt, w), g in m.groupby(["opt", "width"]):
         g = g.sort_values("lr")
@@ -99,7 +116,9 @@ def summarise(df, tol=0.01):
         rows.append(dict(opt=opt, width=w, lr_grid=2.0 ** x[i], lr_star=2.0 ** xs, at_edge=at_edge,
                          best_loss=y[i], best_sd=g["sd"].values[i], n_seeds=int(g["n_seeds"].values[i]),
                          basin_oct=basin_octaves(x, y, y[i], tol), n_lrs=len(x),
-                         n_diverged=int((~np.isfinite(y)).sum())))
+                         n_diverged=int((~np.isfinite(y)).sum()),
+                         n_failed=int((~(y[i + 1:] <= best_w[w] + FAIL_MARGIN)).sum()),
+                         rms_per_lr=rms.get((opt, w, 2.0 ** x[i], 0), np.nan)))
     s = pd.DataFrame(rows)
     look = m.set_index(["opt", "width", "lr"])["loss"]
     regs, regs_a = [], []
@@ -168,19 +187,24 @@ def figures(df, s, results_dir, fig_dir):
             if g.empty:
                 continue
             fin = np.isfinite(g.loss)
-            ax.plot(g.lr[fin], g.loss[fin].clip(upper=yhi), "o-", ms=3, color=wcol[w], label=f"d={w}")
+            inr = fin & (g.loss <= yhi)
+            ax.plot(g.lr, g.loss.where(inr), "o-", ms=3, color=wcol[w], label=f"d={w}")
             if (g.sd > 0).any():
-                ax.errorbar(g.lr[fin], g.loss[fin], yerr=g.sd[fin], fmt="none", color=wcol[w], lw=0.8)
-            ax.plot(g.lr[~fin], [yhi] * (~fin).sum(), "x", color=wcol[w], ms=5)
+                ax.errorbar(g.lr[inr], g.loss[inr], yerr=g.sd[inr], fmt="none", color=wcol[w], lw=0.8)
+            off = fin & ~inr
+            stag = yhi + (0.02 + 0.022 * widths.index(w)) * (yhi - ylo)  # staggered band above the cut
+            ax.plot(g.lr[off], [stag] * off.sum(), "^", color=wcol[w], ms=4)
+            ax.plot(g.lr[~fin], [yhi] * (~fin).sum(), "x", color=wcol[w], ms=5, clip_on=False)
             r = s[(s.opt == opt) & (s.width == w)]
             if len(r):
                 ax.axvline(r.lr_star.iloc[0], color=wcol[w], lw=0.6, ls=":")
         ax.set_xscale("log", base=2)
-        ax.set_ylim(ylo, yhi + 0.02)
+        ax.set_ylim(ylo, yhi + 0.11 * (yhi - ylo))
+        ax.axhline(yhi, color="0.6", lw=0.6, ls="--")
         ax.set_xlabel("peak learning rate")
         ax.set_title(OPT_LABEL[opt], fontsize=9)
     axs[0][0].set_ylabel("final validation loss (nats)")
-    axs[0][-1].legend(title="width", fontsize=8)
+    axs[0][0].legend(title=f"width  (\u25b2 = above {yhi:.2f})", fontsize=7, title_fontsize=7, loc="lower right")
     save(fig, "fig1_loss_vs_lr")
     plt.close(fig)
 
@@ -211,10 +235,12 @@ def figures(df, s, results_dir, fig_dir):
     if g.regret_adamw_lr.notna().any():
         ax.plot(g.width, g.regret_adamw_lr, "s--", color=ocol["muon"], label="Muon at AdamW's best lr")
     ax.axhline(0, color="k", lw=0.6)
+    ax.set_yscale("symlog", linthresh=0.01)  # Muon's regrets are ~0.01 nats, AdamW's can be > 1
+    ax.set_ylim(bottom=-0.002)
     ax.set_xscale("log", base=2)
     ax.set_xticks(widths, [str(w) for w in widths])
     ax.set_xlabel("model width")
-    ax.set_ylabel("loss above best (nats)")
+    ax.set_ylabel("loss above best (nats, symlog)")
     ax.legend(fontsize=6.5)
     save(fig, "fig3_regret")
     plt.close(fig)
@@ -259,14 +285,20 @@ def main():
     ap.add_argument("--tol", type=float, default=0.01, help="relative tolerance for basin width")
     a = ap.parse_args()
     df = load(a.results)
-    s = summarise(df, a.tol)
+    s = summarise(df, a.tol, a.results)
     os.makedirs(a.out, exist_ok=True)
     df.to_csv(os.path.join(a.out, "runs.csv"), index=False)
     s.to_csv(os.path.join(a.out, "summary.csv"), index=False)
     gp = gaps(s)
     gp.to_csv(os.path.join(a.out, "gaps.csv"), index=False)
     sl = drift_slopes(s)
+    tab = mean_over_seeds(df).pivot_table(index=["opt", "width"], columns="lr", values="loss")
+    tab.to_csv(os.path.join(a.out, "loss_table.csv"))
+    tab.columns = [f"2^{int(round(np.log2(c)))}" for c in tab.columns]
     pd.set_option("display.width", 200)
+    print("Final validation loss (mean over seeds) by learning rate:")
+    print(tab.to_string(float_format=lambda v: f"{v:.3f}"), "\n")
+    print(f"n_failed: runs above the optimal lr ending > {FAIL_MARGIN} nats above the best loss at that width\n")
     print(f"{len(df)} runs ({int(df.diverged.sum())} diverged)\n")
     print(s.to_string(index=False, float_format=lambda v: f"{v:.4g}"))
     print("\nBest-loss gap vs AdamW (negative = better than AdamW):")
