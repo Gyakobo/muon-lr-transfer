@@ -16,20 +16,17 @@
 \daterevised{ }
 \dateaccepted{ }
 \datepublished{ }
-\hreflink{https://doi.org/}
 
 \usepackage{multirow}
 \graphicspath{{../figures/}{figures/}{./}}
 
 \Title{Shared or Transferable? Muon's Learning-Rate Scaling Rules at Small Scale}
-\TitleCitation{Shared or Transferable? Muon's Learning-Rate Scaling Rules at Small Scale}
 
 % CHECK: affiliation
 \newcommand{\orcidauthorA}{0009-0006-6820-0713}
 \Author{Andrew Gyakobo \orcidA{}}
 \AuthorNames{Andrew Gyakobo}
-\AuthorCitation{Gyakobo, A.}
-\address{Independent Researcher, Voorhees, NJ 08043, USA}
+\address{Independent Researcher, Voorhees, NJ 08043, USA; andygyakobo@gmail.com}
 \corres{Correspondence: andygyakobo@gmail.com}
 
 \abstract{Muon, an optimiser that orthogonalises the momentum of each hidden weight matrix, is used with two rules for scaling its update: the original rule, meant to keep the learning rate independent of model width, and an RMS-matching rule, meant to let Muon reuse a learning rate tuned for AdamW. We test what each delivers on one consumer GPU, training Transformers of width 64 to 768 on TinyStories under standard parameterisation and sweeping the learning rate over eight octaves for AdamW and both Muon rules (388 runs, three seeds around each optimum). Under RMS matching, Muon at AdamW's optimal learning rate lost at most 0.019~nats, and its update size matched AdamW's. The same rule made Muon's optimum fall with width (log--log slope $-0.65\pm0.06$), whereas the original rule kept it nearly fixed ($-0.11\pm0.05$); their difference, $-0.54\pm0.08$, matches the $-1/2$ implied by the rules' ratio. Reusing the narrowest model's optimum at twelve times the width cost 0.17~nats under RMS matching and under 0.001~nats under the original rule. Controls show that part of the original rule's transfer relies on a well-tuned embedding learning rate, and that Muon's lead over AdamW shrinks from 0.20--0.29 to 0.07--0.08~nats as training grows from 25M to 100M tokens.}

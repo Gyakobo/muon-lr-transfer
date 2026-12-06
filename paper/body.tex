@@ -98,7 +98,10 @@ For each arm and width, using the final loss averaged over seeds, we report:
 Figure~\ref{fig:sweep} shows the main sweep and Table~\ref{tab:results} summarises it. At 50M tokens, Muon-RMS reaches a validation loss 0.12--0.14~nats below AdamW's at every width, far more than the seed-to-seed standard deviation at any optimum (at most 0.018~nats). Muon-orig reaches the same loss as Muon-RMS to within 0.011~nats at every width, so the choice of scaling rule changes where the optimum lies, not how good it is. Section~\ref{sec:tokens} shows that the size of Muon's lead depends strongly on the training budget.
 
 \begin{figure}[H]
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
 \includegraphics[width=\linewidth]{fig1_loss_vs_lr.png}
+\end{adjustwidth}
 \caption{Final validation loss against peak learning rate for each optimiser and width (mean over seeds where three were run; error bars are seed standard deviations). Dotted lines mark the fitted optima $\eta^{\ast}$. Triangles above the dashed line are runs that ended above the plotted range.\label{fig:sweep}}
 \end{figure}
 
@@ -117,7 +120,10 @@ AdamW's best grid learning rate and Muon-RMS's coincide or differ by one or two 
 \end{table}
 
 \begin{figure}[H]
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
 \includegraphics[width=\linewidth]{fig4_curves_and_update_rms.png}
+\end{adjustwidth}
 \caption{Left: validation loss during training at each width's optimal learning rate, AdamW (solid) and Muon-RMS (dashed). Right: realised update RMS of the hidden matrices per unit scheduled learning rate over the same runs.\label{fig:curves}}
 \end{figure}
 
