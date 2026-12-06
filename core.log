@@ -1,0 +1,1217 @@
+configs/1_core.yaml: 64 runs, 0 done, 64 to go
+
+=== 1/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w128_lr4.883e-04_s0: 7.69M params (1.18M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 4.5009 val 4.3299 (163,085 tok/s)
+  step 500/3051 train 3.7413 val 3.6709 (235,671 tok/s)
+  step 750/3051 train 3.3406 val 3.3110 (275,069 tok/s)
+  step 1000/3051 train 3.1043 val 3.0904 (300,264 tok/s)
+  step 1250/3051 train 2.9739 val 2.9306 (318,305 tok/s)
+  step 1500/3051 train 2.8389 val 2.8261 (330,307 tok/s)
+  step 1750/3051 train 2.7672 val 2.7374 (339,280 tok/s)
+  step 2000/3051 train 2.6765 val 2.6705 (347,885 tok/s)
+  step 2250/3051 train 2.6291 val 2.6223 (353,734 tok/s)
+  step 2500/3051 train 2.6207 val 2.5865 (358,777 tok/s)
+  step 2750/3051 train 2.5695 val 2.5638 (363,209 tok/s)
+  step 3000/3051 train 2.5581 val 2.5461 (367,159 tok/s)
+  step 3051/3051 train 2.5516 val 2.5425 (366,566 tok/s)
+[done] adamw_w128_lr4.883e-04_s0: final val 2.5425 in 2.3 min
+[sweep] 1/64 in 0.04 h; ~2.47 h left (rough: later runs may be wider)
+
+=== 2/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w128_lr9.766e-04_s0: 7.69M params (1.18M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 4.0355 val 3.9560 (323,085 tok/s)
+  step 500/3051 train 3.3886 val 3.3231 (362,855 tok/s)
+  step 750/3051 train 3.0057 val 2.9823 (379,773 tok/s)
+  step 1000/3051 train 2.7839 val 2.7704 (389,027 tok/s)
+  step 1250/3051 train 2.6599 val 2.6194 (394,371 tok/s)
+  step 1500/3051 train 2.5325 val 2.5222 (397,820 tok/s)
+  step 1750/3051 train 2.4667 val 2.4380 (399,681 tok/s)
+  step 2000/3051 train 2.3765 val 2.3711 (401,303 tok/s)
+  step 2250/3051 train 2.3316 val 2.3275 (402,667 tok/s)
+  step 2500/3051 train 2.3251 val 2.2955 (404,086 tok/s)
+  step 2750/3051 train 2.2763 val 2.2717 (405,796 tok/s)
+  step 3000/3051 train 2.2649 val 2.2554 (406,349 tok/s)
+  step 3051/3051 train 2.2586 val 2.2529 (405,255 tok/s)
+[done] adamw_w128_lr9.766e-04_s0: final val 2.2529 in 2.1 min
+[sweep] 2/64 in 0.07 h; ~2.31 h left (rough: later runs may be wider)
+
+=== 3/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w128_lr1.953e-03_s0: 7.69M params (1.18M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.8298 val 3.7751 (336,328 tok/s)
+  step 500/3051 train 3.1647 val 3.1046 (373,453 tok/s)
+  step 750/3051 train 2.8205 val 2.7902 (386,184 tok/s)
+  step 1000/3051 train 2.6205 val 2.6023 (395,095 tok/s)
+  step 1250/3051 train 2.5153 val 2.4804 (400,412 tok/s)
+  step 1500/3051 train 2.3992 val 2.3898 (403,368 tok/s)
+  step 1750/3051 train 2.3429 val 2.3149 (405,254 tok/s)
+  step 2000/3051 train 2.2557 val 2.2547 (407,385 tok/s)
+  step 2250/3051 train 2.2145 val 2.2102 (408,602 tok/s)
+  step 2500/3051 train 2.2079 val 2.1789 (408,651 tok/s)
+  step 2750/3051 train 2.1568 val 2.1517 (409,185 tok/s)
+  step 3000/3051 train 2.1458 val 2.1350 (409,314 tok/s)
+  step 3051/3051 train 2.1385 val 2.1323 (407,805 tok/s)
+[done] adamw_w128_lr1.953e-03_s0: final val 2.1323 in 2.0 min
+[sweep] 3/64 in 0.11 h; ~2.23 h left (rough: later runs may be wider)
+
+=== 4/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w128_lr3.906e-03_s0: 7.69M params (1.18M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.7367 val 3.6578 (327,307 tok/s)
+  step 500/3051 train 3.0530 val 2.9887 (364,266 tok/s)
+  step 750/3051 train 2.7013 val 2.6814 (379,327 tok/s)
+  step 1000/3051 train 2.5292 val 2.5253 (388,234 tok/s)
+  step 1250/3051 train 2.4403 val 2.4089 (392,653 tok/s)
+  step 1500/3051 train 2.3454 val 2.3304 (396,027 tok/s)
+  step 1750/3051 train 2.2937 val 2.2700 (398,174 tok/s)
+  step 2000/3051 train 2.2095 val 2.2123 (399,565 tok/s)
+  step 2250/3051 train 2.1693 val 2.1653 (401,289 tok/s)
+  step 2500/3051 train 2.1603 val 2.1315 (402,603 tok/s)
+  step 2750/3051 train 2.1083 val 2.1049 (402,385 tok/s)
+  step 3000/3051 train 2.0981 val 2.0893 (402,718 tok/s)
+  step 3051/3051 train 2.0896 val 2.0865 (401,219 tok/s)
+[done] adamw_w128_lr3.906e-03_s0: final val 2.0865 in 2.1 min
+[sweep] 4/64 in 0.15 h; ~2.18 h left (rough: later runs may be wider)
+
+=== 5/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w128_lr7.812e-03_s0: 7.69M params (1.18M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.7454 val 3.6724 (331,955 tok/s)
+  step 500/3051 train 3.0171 val 2.9603 (369,144 tok/s)
+  step 750/3051 train 2.7010 val 2.6823 (383,410 tok/s)
+  step 1000/3051 train 2.5485 val 2.5433 (389,433 tok/s)
+  step 1250/3051 train 2.4800 val 2.4445 (393,147 tok/s)
+  step 1500/3051 train 2.3837 val 2.3672 (397,496 tok/s)
+  step 1750/3051 train 2.3303 val 2.3054 (399,793 tok/s)
+  step 2000/3051 train 2.2419 val 2.2414 (401,733 tok/s)
+  step 2250/3051 train 2.1924 val 2.1860 (403,003 tok/s)
+  step 2500/3051 train 2.1756 val 2.1444 (404,347 tok/s)
+  step 2750/3051 train 2.1214 val 2.1154 (405,777 tok/s)
+  step 3000/3051 train 2.1055 val 2.0953 (405,552 tok/s)
+  step 3051/3051 train 2.0964 val 2.0922 (404,282 tok/s)
+[done] adamw_w128_lr7.812e-03_s0: final val 2.0922 in 2.1 min
+[sweep] 5/64 in 0.18 h; ~2.13 h left (rough: later runs may be wider)
+
+=== 6/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w128_lr1.562e-02_s0: 7.69M params (1.18M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.8145 val 3.7630 (330,649 tok/s)
+  step 500/3051 train 3.1757 val 3.1160 (367,594 tok/s)
+  step 750/3051 train 2.8346 val 2.8132 (380,208 tok/s)
+  step 1000/3051 train 2.6403 val 2.6317 (387,004 tok/s)
+  step 1250/3051 train 2.5374 val 2.5073 (393,042 tok/s)
+  step 1500/3051 train 2.4252 val 2.4088 (396,059 tok/s)
+  step 1750/3051 train 2.3567 val 2.3272 (398,279 tok/s)
+  step 2000/3051 train 2.2542 val 2.2512 (400,141 tok/s)
+  step 2250/3051 train 2.1943 val 2.1883 (401,023 tok/s)
+  step 2500/3051 train 2.1646 val 2.1387 (402,213 tok/s)
+  step 2750/3051 train 2.0947 val 2.0901 (403,035 tok/s)
+  step 3000/3051 train 2.0742 val 2.0646 (403,290 tok/s)
+  step 3051/3051 train 2.0660 val 2.0606 (402,265 tok/s)
+[done] adamw_w128_lr1.562e-02_s0: final val 2.0606 in 2.1 min
+[sweep] 6/64 in 0.22 h; ~2.09 h left (rough: later runs may be wider)
+
+=== 7/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w128_lr3.125e-02_s0: 7.69M params (1.18M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 4.3347 val 4.2817 (328,391 tok/s)
+  step 500/3051 train 4.0174 val 3.9547 (366,457 tok/s)
+  step 750/3051 train 3.7103 val 3.7041 (382,890 tok/s)
+  step 1000/3051 train 3.5865 val 3.5534 (390,215 tok/s)
+  step 1250/3051 train 3.3707 val 3.3402 (394,971 tok/s)
+  step 1500/3051 train 2.9291 val 2.9001 (397,747 tok/s)
+  step 1750/3051 train 2.7390 val 2.7023 (399,762 tok/s)
+  step 2000/3051 train 2.5675 val 2.5559 (401,371 tok/s)
+  step 2250/3051 train 2.4592 val 2.4507 (402,839 tok/s)
+  step 2500/3051 train 2.3928 val 2.3601 (404,947 tok/s)
+  step 2750/3051 train 2.2981 val 2.2962 (405,913 tok/s)
+  step 3000/3051 train 2.2575 val 2.2465 (406,206 tok/s)
+  step 3051/3051 train 2.2478 val 2.2423 (405,161 tok/s)
+[done] adamw_w128_lr3.125e-02_s0: final val 2.2423 in 2.1 min
+[sweep] 7/64 in 0.25 h; ~2.05 h left (rough: later runs may be wider)
+
+=== 8/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w128_lr6.250e-02_s0: 7.69M params (1.18M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 4.9692 val 4.9554 (328,802 tok/s)
+  step 500/3051 train 4.9738 val 4.9645 (365,791 tok/s)
+  step 750/3051 train 5.0121 val 4.9676 (382,413 tok/s)
+  step 1000/3051 train 5.0112 val 5.0308 (391,042 tok/s)
+  step 1250/3051 train 5.0400 val 5.0284 (395,030 tok/s)
+  step 1500/3051 train 4.9153 val 4.9015 (397,969 tok/s)
+  step 1750/3051 train 4.8338 val 4.8137 (400,469 tok/s)
+  step 2000/3051 train 4.7214 val 4.6909 (401,501 tok/s)
+  step 2250/3051 train 4.6143 val 4.6035 (402,864 tok/s)
+  step 2500/3051 train 4.5514 val 4.5163 (403,534 tok/s)
+  step 2750/3051 train 4.4065 val 4.3954 (404,957 tok/s)
+  step 3000/3051 train 4.3250 val 4.3073 (406,166 tok/s)
+  step 3051/3051 train 4.3239 val 4.3095 (405,119 tok/s)
+[done] adamw_w128_lr6.250e-02_s0: final val 4.3095 in 2.1 min
+[sweep] 8/64 in 0.29 h; ~2.01 h left (rough: later runs may be wider)
+
+=== 9/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w128_lr4.883e-04_s0: 7.69M params (1.18M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 4.4667 val 4.2789 (189,720 tok/s)
+  step 500/3051 train 3.6819 val 3.6184 (197,367 tok/s)
+  step 750/3051 train 3.2763 val 3.2433 (196,634 tok/s)
+  step 1000/3051 train 2.9851 val 2.9647 (197,367 tok/s)
+  step 1250/3051 train 2.8178 val 2.7723 (199,525 tok/s)
+  step 1500/3051 train 2.6629 val 2.6472 (200,778 tok/s)
+  step 1750/3051 train 2.5856 val 2.5537 (199,520 tok/s)
+  step 2000/3051 train 2.4922 val 2.4880 (199,115 tok/s)
+  step 2250/3051 train 2.4480 val 2.4423 (198,489 tok/s)
+  step 2500/3051 train 2.4437 val 2.4093 (200,441 tok/s)
+  step 2750/3051 train 2.3928 val 2.3876 (202,453 tok/s)
+  step 3000/3051 train 2.3825 val 2.3718 (201,999 tok/s)
+  step 3051/3051 train 2.3778 val 2.3700 (201,421 tok/s)
+[done] muon_w128_lr4.883e-04_s0: final val 2.3700 in 4.1 min
+[sweep] 9/64 in 0.36 h; ~2.18 h left (rough: later runs may be wider)
+
+=== 10/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w128_lr9.766e-04_s0: 7.69M params (1.18M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.9579 val 3.8689 (183,585 tok/s)
+  step 500/3051 train 3.2675 val 3.1998 (196,439 tok/s)
+  step 750/3051 train 2.8004 val 2.7705 (200,803 tok/s)
+  step 1000/3051 train 2.5569 val 2.5400 (202,142 tok/s)
+  step 1250/3051 train 2.4400 val 2.4036 (206,816 tok/s)
+  step 1500/3051 train 2.3290 val 2.3141 (203,947 tok/s)
+  step 1750/3051 train 2.2774 val 2.2488 (201,857 tok/s)
+  step 2000/3051 train 2.2009 val 2.2013 (201,000 tok/s)
+  step 2250/3051 train 2.1705 val 2.1659 (200,085 tok/s)
+  step 2500/3051 train 2.1712 val 2.1408 (199,092 tok/s)
+  step 2750/3051 train 2.1275 val 2.1239 (200,035 tok/s)
+  step 3000/3051 train 2.1202 val 2.1111 (200,603 tok/s)
+  step 3051/3051 train 2.1158 val 2.1104 (200,315 tok/s)
+[done] muon_w128_lr9.766e-04_s0: final val 2.1104 in 4.2 min
+[sweep] 10/64 in 0.43 h; ~2.31 h left (rough: later runs may be wider)
+
+=== 11/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w128_lr1.953e-03_s0: 7.69M params (1.18M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.6816 val 3.5918 (191,282 tok/s)
+  step 500/3051 train 2.8548 val 2.7907 (197,605 tok/s)
+  step 750/3051 train 2.5000 val 2.4828 (202,714 tok/s)
+  step 1000/3051 train 2.3451 val 2.3349 (205,491 tok/s)
+  step 1250/3051 train 2.2780 val 2.2475 (211,423 tok/s)
+  step 1500/3051 train 2.1968 val 2.1873 (207,678 tok/s)
+  step 1750/3051 train 2.1580 val 2.1333 (205,703 tok/s)
+  step 2000/3051 train 2.0888 val 2.0941 (203,092 tok/s)
+  step 2250/3051 train 2.0605 val 2.0608 (203,586 tok/s)
+  step 2500/3051 train 2.0626 val 2.0355 (204,243 tok/s)
+  step 2750/3051 train 2.0184 val 2.0168 (203,787 tok/s)
+  step 3000/3051 train 2.0117 val 2.0055 (206,108 tok/s)
+  step 3051/3051 train 2.0073 val 2.0033 (205,498 tok/s)
+[done] muon_w128_lr1.953e-03_s0: final val 2.0033 in 4.1 min
+[sweep] 11/64 in 0.50 h; ~2.39 h left (rough: later runs may be wider)
+
+=== 12/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w128_lr3.906e-03_s0: 7.69M params (1.18M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.3857 val 3.2722 (190,950 tok/s)
+  step 500/3051 train 2.6414 val 2.5879 (206,236 tok/s)
+  step 750/3051 train 2.3833 val 2.3723 (210,708 tok/s)
+  step 1000/3051 train 2.2752 val 2.2691 (211,853 tok/s)
+  step 1250/3051 train 2.2271 val 2.1984 (211,697 tok/s)
+  step 1500/3051 train 2.1531 val 2.1418 (213,402 tok/s)
+  step 1750/3051 train 2.1163 val 2.0932 (216,061 tok/s)
+  step 2000/3051 train 2.0431 val 2.0480 (213,202 tok/s)
+  step 2250/3051 train 2.0129 val 2.0138 (213,619 tok/s)
+  step 2500/3051 train 2.0103 val 1.9835 (212,993 tok/s)
+  step 2750/3051 train 1.9636 val 1.9619 (212,535 tok/s)
+  step 3000/3051 train 1.9551 val 1.9483 (211,207 tok/s)
+  step 3051/3051 train 1.9488 val 1.9460 (210,951 tok/s)
+[done] muon_w128_lr3.906e-03_s0: final val 1.9460 in 3.9 min
+[sweep] 12/64 in 0.56 h; ~2.44 h left (rough: later runs may be wider)
+
+=== 13/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w128_lr7.812e-03_s0: 7.69M params (1.18M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.1575 val 3.0575 (208,511 tok/s)
+  step 500/3051 train 2.5789 val 2.5313 (218,080 tok/s)
+  step 750/3051 train 2.3757 val 2.3654 (219,346 tok/s)
+  step 1000/3051 train 2.2826 val 2.2735 (220,290 tok/s)
+  step 1250/3051 train 2.2396 val 2.2074 (219,313 tok/s)
+  step 1500/3051 train 2.1640 val 2.1544 (214,275 tok/s)
+  step 1750/3051 train 2.1250 val 2.1016 (213,539 tok/s)
+  step 2000/3051 train 2.0497 val 2.0533 (211,147 tok/s)
+  step 2250/3051 train 2.0132 val 2.0129 (210,506 tok/s)
+  step 2500/3051 train 2.0036 val 1.9774 (208,052 tok/s)
+  step 2750/3051 train 1.9527 val 1.9508 (206,620 tok/s)
+  step 3000/3051 train 1.9403 val 1.9347 (207,411 tok/s)
+  step 3051/3051 train 1.9344 val 1.9304 (206,451 tok/s)
+[done] muon_w128_lr7.812e-03_s0: final val 1.9304 in 4.0 min
+[sweep] 13/64 in 0.63 h; ~2.47 h left (rough: later runs may be wider)
+
+=== 14/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w128_lr1.562e-02_s0: 7.69M params (1.18M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.0744 val 2.9813 (173,603 tok/s)
+  step 500/3051 train 2.5977 val 2.5482 (185,587 tok/s)
+  step 750/3051 train 2.4181 val 2.4090 (187,682 tok/s)
+  step 1000/3051 train 2.3347 val 2.3264 (188,622 tok/s)
+  step 1250/3051 train 2.2943 val 2.2676 (191,217 tok/s)
+  step 1500/3051 train 2.2200 val 2.2107 (195,723 tok/s)
+  step 1750/3051 train 2.1781 val 2.1511 (196,764 tok/s)
+  step 2000/3051 train 2.0962 val 2.0968 (199,072 tok/s)
+  step 2250/3051 train 2.0508 val 2.0472 (200,179 tok/s)
+  step 2500/3051 train 2.0301 val 2.0018 (202,013 tok/s)
+  step 2750/3051 train 1.9681 val 1.9657 (203,189 tok/s)
+  step 3000/3051 train 1.9502 val 1.9443 (203,817 tok/s)
+  step 3051/3051 train 1.9424 val 1.9406 (203,769 tok/s)
+[done] muon_w128_lr1.562e-02_s0: final val 1.9406 in 4.1 min
+[sweep] 14/64 in 0.70 h; ~2.50 h left (rough: later runs may be wider)
+
+=== 15/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w128_lr3.125e-02_s0: 7.69M params (1.18M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.0575 val 2.9722 (181,953 tok/s)
+  step 500/3051 train 2.6541 val 2.6118 (189,744 tok/s)
+  step 750/3051 train 2.5025 val 2.4892 (189,984 tok/s)
+  step 1000/3051 train 2.4282 val 2.4257 (196,129 tok/s)
+  step 1250/3051 train 2.3926 val 2.3567 (197,257 tok/s)
+  step 1500/3051 train 2.3169 val 2.3023 (197,118 tok/s)
+  step 1750/3051 train 2.2677 val 2.2403 (196,776 tok/s)
+  step 2000/3051 train 2.1752 val 2.1744 (194,978 tok/s)
+  step 2250/3051 train 2.1165 val 2.1140 (194,874 tok/s)
+  step 2500/3051 train 2.0791 val 2.0487 (193,968 tok/s)
+  step 2750/3051 train 2.0057 val 2.0027 (193,644 tok/s)
+  step 3000/3051 train 1.9796 val 1.9722 (194,934 tok/s)
+  step 3051/3051 train 1.9709 val 1.9684 (195,510 tok/s)
+[done] muon_w128_lr3.125e-02_s0: final val 1.9684 in 4.3 min
+[sweep] 15/64 in 0.77 h; ~2.52 h left (rough: later runs may be wider)
+
+=== 16/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w128_lr6.250e-02_s0: 7.69M params (1.18M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.1119 val 3.0459 (194,638 tok/s)
+  step 500/3051 train 2.7953 val 2.7508 (199,368 tok/s)
+  step 750/3051 train 2.6707 val 2.6581 (199,440 tok/s)
+  step 1000/3051 train 2.5957 val 2.6029 (197,172 tok/s)
+  step 1250/3051 train 2.5526 val 2.5170 (198,416 tok/s)
+  step 1500/3051 train 2.4699 val 2.4569 (200,383 tok/s)
+  step 1750/3051 train 2.4105 val 2.3742 (199,266 tok/s)
+  step 2000/3051 train 2.3058 val 2.2983 (199,103 tok/s)
+  step 2250/3051 train 2.2309 val 2.2245 (199,821 tok/s)
+  step 2500/3051 train 2.1767 val 2.1438 (200,556 tok/s)
+  step 2750/3051 train 2.0851 val 2.0796 (200,697 tok/s)
+  step 3000/3051 train 2.0501 val 2.0416 (200,451 tok/s)
+  step 3051/3051 train 2.0419 val 2.0397 (199,788 tok/s)
+[done] muon_w128_lr6.250e-02_s0: final val 2.0397 in 4.2 min
+[sweep] 16/64 in 0.84 h; ~2.53 h left (rough: later runs may be wider)
+
+=== 17/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w256_lr4.883e-04_s0: 17.73M params (4.72M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.9202 val 3.8432 (142,062 tok/s)
+  step 500/3051 train 3.2162 val 3.1478 (178,036 tok/s)
+  step 750/3051 train 2.8319 val 2.8094 (194,533 tok/s)
+  step 1000/3051 train 2.6114 val 2.5959 (203,961 tok/s)
+  step 1250/3051 train 2.4821 val 2.4416 (209,898 tok/s)
+  step 1500/3051 train 2.3544 val 2.3397 (213,958 tok/s)
+  step 1750/3051 train 2.2863 val 2.2584 (217,039 tok/s)
+  step 2000/3051 train 2.1986 val 2.2009 (219,367 tok/s)
+  step 2250/3051 train 2.1562 val 2.1541 (221,249 tok/s)
+  step 2500/3051 train 2.1496 val 2.1206 (222,770 tok/s)
+  step 2750/3051 train 2.0994 val 2.0962 (224,023 tok/s)
+  step 3000/3051 train 2.0894 val 2.0811 (225,075 tok/s)
+  step 3051/3051 train 2.0825 val 2.0781 (224,598 tok/s)
+[done] adamw_w256_lr4.883e-04_s0: final val 2.0781 in 3.7 min
+[sweep] 17/64 in 0.91 h; ~2.50 h left (rough: later runs may be wider)
+
+=== 18/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w256_lr9.766e-04_s0: 17.73M params (4.72M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.6634 val 3.5651 (204,513 tok/s)
+  step 500/3051 train 2.9461 val 2.8832 (219,501 tok/s)
+  step 750/3051 train 2.5763 val 2.5615 (225,114 tok/s)
+  step 1000/3051 train 2.3859 val 2.3729 (227,983 tok/s)
+  step 1250/3051 train 2.2915 val 2.2596 (229,760 tok/s)
+  step 1500/3051 train 2.1857 val 2.1733 (230,994 tok/s)
+  step 1750/3051 train 2.1304 val 2.1071 (231,749 tok/s)
+  step 2000/3051 train 2.0489 val 2.0541 (232,405 tok/s)
+  step 2250/3051 train 2.0122 val 2.0114 (232,956 tok/s)
+  step 2500/3051 train 2.0058 val 1.9793 (233,353 tok/s)
+  step 2750/3051 train 1.9558 val 1.9559 (233,712 tok/s)
+  step 3000/3051 train 1.9473 val 1.9410 (234,004 tok/s)
+  step 3051/3051 train 1.9401 val 1.9394 (233,324 tok/s)
+[done] adamw_w256_lr9.766e-04_s0: final val 1.9394 in 3.6 min
+[sweep] 18/64 in 0.97 h; ~2.47 h left (rough: later runs may be wider)
+
+=== 19/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w256_lr1.953e-03_s0: 17.73M params (4.72M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.4804 val 3.3856 (205,231 tok/s)
+  step 500/3051 train 2.8084 val 2.7496 (219,926 tok/s)
+  step 750/3051 train 2.4785 val 2.4580 (225,396 tok/s)
+  step 1000/3051 train 2.3124 val 2.3008 (228,299 tok/s)
+  step 1250/3051 train 2.2260 val 2.1918 (230,009 tok/s)
+  step 1500/3051 train 2.1245 val 2.1122 (231,179 tok/s)
+  step 1750/3051 train 2.0699 val 2.0485 (232,057 tok/s)
+  step 2000/3051 train 1.9865 val 1.9913 (232,671 tok/s)
+  step 2250/3051 train 1.9474 val 1.9502 (233,204 tok/s)
+  step 2500/3051 train 1.9370 val 1.9114 (233,586 tok/s)
+  step 2750/3051 train 1.8850 val 1.8872 (233,908 tok/s)
+  step 3000/3051 train 1.8746 val 1.8709 (234,172 tok/s)
+  step 3051/3051 train 1.8679 val 1.8682 (233,500 tok/s)
+[done] adamw_w256_lr1.953e-03_s0: final val 1.8682 in 3.6 min
+[sweep] 19/64 in 1.03 h; ~2.43 h left (rough: later runs may be wider)
+
+=== 20/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w256_lr3.906e-03_s0: 17.73M params (4.72M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.4427 val 3.3507 (205,464 tok/s)
+  step 500/3051 train 2.7769 val 2.7267 (220,326 tok/s)
+  step 750/3051 train 2.4710 val 2.4553 (225,737 tok/s)
+  step 1000/3051 train 2.3141 val 2.3043 (228,496 tok/s)
+  step 1250/3051 train 2.2295 val 2.1980 (230,223 tok/s)
+  step 1500/3051 train 2.1296 val 2.1178 (231,357 tok/s)
+  step 1750/3051 train 2.0702 val 2.0480 (232,255 tok/s)
+  step 2000/3051 train 1.9841 val 1.9872 (232,915 tok/s)
+  step 2250/3051 train 1.9410 val 1.9403 (233,463 tok/s)
+  step 2500/3051 train 1.9266 val 1.9017 (233,856 tok/s)
+  step 2750/3051 train 1.8728 val 1.8727 (234,215 tok/s)
+  step 3000/3051 train 1.8592 val 1.8544 (234,503 tok/s)
+  step 3051/3051 train 1.8502 val 1.8510 (233,842 tok/s)
+[done] adamw_w256_lr3.906e-03_s0: final val 1.8510 in 3.6 min
+[sweep] 20/64 in 1.09 h; ~2.39 h left (rough: later runs may be wider)
+
+=== 21/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w256_lr7.812e-03_s0: 17.73M params (4.72M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.5919 val 3.5169 (205,451 tok/s)
+  step 500/3051 train 2.9178 val 2.8597 (220,287 tok/s)
+  step 750/3051 train 2.5546 val 2.5368 (225,769 tok/s)
+  step 1000/3051 train 2.3735 val 2.3682 (228,566 tok/s)
+  step 1250/3051 train 2.2795 val 2.2445 (230,348 tok/s)
+  step 1500/3051 train 2.1749 val 2.1606 (231,529 tok/s)
+  step 1750/3051 train 2.1104 val 2.0834 (232,372 tok/s)
+  step 2000/3051 train 2.0136 val 2.0160 (232,940 tok/s)
+  step 2250/3051 train 1.9627 val 1.9618 (233,404 tok/s)
+  step 2500/3051 train 1.9387 val 1.9137 (233,779 tok/s)
+  step 2750/3051 train 1.8793 val 1.8765 (234,117 tok/s)
+  step 3000/3051 train 1.8607 val 1.8551 (234,404 tok/s)
+  step 3051/3051 train 1.8531 val 1.8505 (233,749 tok/s)
+[done] adamw_w256_lr7.812e-03_s0: final val 1.8505 in 3.6 min
+[sweep] 21/64 in 1.15 h; ~2.35 h left (rough: later runs may be wider)
+
+=== 22/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w256_lr1.562e-02_s0: 17.73M params (4.72M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 4.2740 val 4.2288 (205,258 tok/s)
+  step 500/3051 train 4.3766 val 4.3236 (220,024 tok/s)
+  step 750/3051 train 4.3201 val 4.2907 (225,628 tok/s)
+  step 1000/3051 train 4.3023 val 4.2928 (228,488 tok/s)
+  step 1250/3051 train 4.3131 val 4.2806 (230,261 tok/s)
+  step 1500/3051 train 4.2389 val 4.2056 (231,449 tok/s)
+  step 1750/3051 train 4.2342 val 4.2162 (232,306 tok/s)
+  step 2000/3051 train 4.1028 val 4.0915 (232,952 tok/s)
+  step 2250/3051 train 4.0082 val 4.0001 (233,427 tok/s)
+  step 2500/3051 train 3.9887 val 3.9593 (233,833 tok/s)
+  step 2750/3051 train 3.8966 val 3.8861 (234,160 tok/s)
+  step 3000/3051 train 3.8486 val 3.8441 (234,443 tok/s)
+  step 3051/3051 train 3.8477 val 3.8496 (233,783 tok/s)
+[done] adamw_w256_lr1.562e-02_s0: final val 3.8496 in 3.6 min
+[sweep] 22/64 in 1.21 h; ~2.31 h left (rough: later runs may be wider)
+
+=== 23/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w256_lr3.125e-02_s0: 17.73M params (4.72M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 4.5420 val 4.5919 (205,432 tok/s)
+  step 500/3051 train 4.8568 val 4.8466 (220,274 tok/s)
+  step 750/3051 train 4.8611 val 4.8715 (225,770 tok/s)
+  step 1000/3051 train 4.6762 val 4.7029 (228,663 tok/s)
+  step 1250/3051 train 4.7017 val 4.6912 (230,411 tok/s)
+  step 1500/3051 train 4.6970 val 4.6597 (231,608 tok/s)
+  step 1750/3051 train 4.6518 val 4.6510 (232,434 tok/s)
+  step 2000/3051 train 4.4920 val 4.4594 (233,078 tok/s)
+  step 2250/3051 train 4.3595 val 4.3449 (233,538 tok/s)
+  step 2500/3051 train 4.2286 val 4.1943 (233,928 tok/s)
+  step 2750/3051 train 4.1273 val 4.1161 (234,247 tok/s)
+  step 3000/3051 train 4.0929 val 4.0823 (234,506 tok/s)
+  step 3051/3051 train 4.0819 val 4.0674 (233,826 tok/s)
+[done] adamw_w256_lr3.125e-02_s0: final val 4.0674 in 3.6 min
+[sweep] 23/64 in 1.27 h; ~2.26 h left (rough: later runs may be wider)
+
+=== 24/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w256_lr6.250e-02_s0: 17.73M params (4.72M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 4.9624 val 4.9639 (205,411 tok/s)
+  step 500/3051 train 5.1337 val 5.1238 (220,376 tok/s)
+  step 750/3051 train 5.2317 val 5.2502 (225,868 tok/s)
+  step 1000/3051 train 5.2086 val 5.2308 (228,708 tok/s)
+  step 1250/3051 train 5.2783 val 5.2375 (230,323 tok/s)
+  step 1500/3051 train 5.1631 val 5.1506 (231,486 tok/s)
+  step 1750/3051 train 5.0605 val 5.0320 (232,284 tok/s)
+  step 2000/3051 train 5.0241 val 5.0021 (232,945 tok/s)
+  step 2250/3051 train 4.8949 val 4.8978 (233,479 tok/s)
+  step 2500/3051 train 4.7782 val 4.7394 (233,887 tok/s)
+  step 2750/3051 train 4.6659 val 4.6334 (234,182 tok/s)
+  step 3000/3051 train 4.5431 val 4.5237 (234,467 tok/s)
+  step 3051/3051 train 4.5282 val 4.5132 (233,796 tok/s)
+[done] adamw_w256_lr6.250e-02_s0: final val 4.5132 in 3.6 min
+[sweep] 24/64 in 1.33 h; ~2.21 h left (rough: later runs may be wider)
+
+=== 25/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w256_lr4.883e-04_s0: 17.73M params (4.72M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.8431 val 3.7605 (150,470 tok/s)
+  step 500/3051 train 3.1630 val 3.0911 (152,798 tok/s)
+  step 750/3051 train 2.7011 val 2.6722 (152,268 tok/s)
+  step 1000/3051 train 2.4609 val 2.4455 (152,799 tok/s)
+  step 1250/3051 train 2.3336 val 2.2964 (153,478 tok/s)
+  step 1500/3051 train 2.2116 val 2.1989 (154,863 tok/s)
+  step 1750/3051 train 2.1515 val 2.1267 (157,168 tok/s)
+  step 2000/3051 train 2.0704 val 2.0734 (158,681 tok/s)
+  step 2250/3051 train 2.0352 val 2.0346 (158,998 tok/s)
+  step 2500/3051 train 2.0337 val 2.0068 (158,665 tok/s)
+  step 2750/3051 train 1.9876 val 1.9864 (158,403 tok/s)
+  step 3000/3051 train 1.9804 val 1.9729 (157,725 tok/s)
+  step 3051/3051 train 1.9732 val 1.9712 (157,360 tok/s)
+[done] muon_w256_lr4.883e-04_s0: final val 1.9712 in 5.3 min
+[sweep] 25/64 in 1.42 h; ~2.21 h left (rough: later runs may be wider)
+
+=== 26/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w256_lr9.766e-04_s0: 17.73M params (4.72M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.5719 val 3.4765 (147,124 tok/s)
+  step 500/3051 train 2.7588 val 2.6892 (153,562 tok/s)
+  step 750/3051 train 2.3626 val 2.3444 (158,096 tok/s)
+  step 1000/3051 train 2.1868 val 2.1799 (160,652 tok/s)
+  step 1250/3051 train 2.1085 val 2.0801 (158,692 tok/s)
+  step 1500/3051 train 2.0183 val 2.0117 (160,703 tok/s)
+  step 1750/3051 train 1.9729 val 1.9526 (160,035 tok/s)
+  step 2000/3051 train 1.8994 val 1.9092 (161,941 tok/s)
+  step 2250/3051 train 1.8706 val 1.8742 (162,435 tok/s)
+  step 2500/3051 train 1.8703 val 1.8475 (162,710 tok/s)
+  step 2750/3051 train 1.8255 val 1.8282 (162,930 tok/s)
+  step 3000/3051 train 1.8189 val 1.8158 (161,775 tok/s)
+  step 3051/3051 train 1.8114 val 1.8143 (161,449 tok/s)
+[done] muon_w256_lr9.766e-04_s0: final val 1.8143 in 5.2 min
+[sweep] 26/64 in 1.50 h; ~2.20 h left (rough: later runs may be wider)
+
+=== 27/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w256_lr1.953e-03_s0: 17.73M params (4.72M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.2848 val 3.1747 (134,939 tok/s)
+  step 500/3051 train 2.4911 val 2.4376 (147,618 tok/s)
+  step 750/3051 train 2.2100 val 2.2000 (148,227 tok/s)
+  step 1000/3051 train 2.0944 val 2.0881 (152,023 tok/s)
+  step 1250/3051 train 2.0368 val 2.0125 (155,821 tok/s)
+  step 1500/3051 train 1.9567 val 1.9480 (154,861 tok/s)
+  step 1750/3051 train 1.9135 val 1.8937 (154,744 tok/s)
+  step 2000/3051 train 1.8408 val 1.8505 (155,141 tok/s)
+  step 2250/3051 train 1.8102 val 1.8141 (155,453 tok/s)
+  step 2500/3051 train 1.8063 val 1.7843 (155,043 tok/s)
+  step 2750/3051 train 1.7601 val 1.7638 (155,201 tok/s)
+  step 3000/3051 train 1.7511 val 1.7500 (155,844 tok/s)
+  step 3051/3051 train 1.7446 val 1.7484 (155,654 tok/s)
+[done] muon_w256_lr1.953e-03_s0: final val 1.7484 in 5.4 min
+[sweep] 27/64 in 1.59 h; ~2.19 h left (rough: later runs may be wider)
+
+=== 28/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w256_lr3.906e-03_s0: 17.73M params (4.72M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.0203 val 2.9075 (141,106 tok/s)
+  step 500/3051 train 2.4130 val 2.3680 (152,700 tok/s)
+  step 750/3051 train 2.1960 val 2.1863 (157,852 tok/s)
+  step 1000/3051 train 2.0933 val 2.0871 (159,033 tok/s)
+  step 1250/3051 train 2.0410 val 2.0136 (161,264 tok/s)
+  step 1500/3051 train 1.9604 val 1.9493 (162,358 tok/s)
+  step 1750/3051 train 1.9165 val 1.8964 (162,123 tok/s)
+  step 2000/3051 train 1.8383 val 1.8492 (161,929 tok/s)
+  step 2250/3051 train 1.8036 val 1.8072 (162,041 tok/s)
+  step 2500/3051 train 1.7961 val 1.7727 (161,546 tok/s)
+  step 2750/3051 train 1.7435 val 1.7475 (161,562 tok/s)
+  step 3000/3051 train 1.7339 val 1.7311 (161,550 tok/s)
+  step 3051/3051 train 1.7264 val 1.7291 (161,144 tok/s)
+[done] muon_w256_lr3.906e-03_s0: final val 1.7291 in 5.2 min
+[sweep] 28/64 in 1.68 h; ~2.16 h left (rough: later runs may be wider)
+
+=== 29/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w256_lr7.812e-03_s0: 17.73M params (4.72M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 2.8978 val 2.8053 (148,220 tok/s)
+  step 500/3051 train 2.4195 val 2.3775 (159,836 tok/s)
+  step 750/3051 train 2.2234 val 2.2161 (162,324 tok/s)
+  step 1000/3051 train 2.1217 val 2.1138 (162,416 tok/s)
+  step 1250/3051 train 2.0692 val 2.0406 (160,484 tok/s)
+  step 1500/3051 train 1.9887 val 1.9787 (161,059 tok/s)
+  step 1750/3051 train 1.9382 val 1.9179 (162,633 tok/s)
+  step 2000/3051 train 1.8553 val 1.8635 (162,578 tok/s)
+  step 2250/3051 train 1.8121 val 1.8142 (163,081 tok/s)
+  step 2500/3051 train 1.7945 val 1.7736 (162,803 tok/s)
+  step 2750/3051 train 1.7363 val 1.7417 (162,902 tok/s)
+  step 3000/3051 train 1.7227 val 1.7210 (162,543 tok/s)
+  step 3051/3051 train 1.7135 val 1.7184 (161,939 tok/s)
+[done] muon_w256_lr7.812e-03_s0: final val 1.7184 in 5.1 min
+[sweep] 29/64 in 1.77 h; ~2.13 h left (rough: later runs may be wider)
+
+=== 30/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w256_lr1.562e-02_s0: 17.73M params (4.72M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 2.8626 val 2.7881 (151,258 tok/s)
+  step 500/3051 train 2.4695 val 2.4297 (154,320 tok/s)
+  step 750/3051 train 2.2854 val 2.2786 (154,370 tok/s)
+  step 1000/3051 train 2.1928 val 2.1848 (154,911 tok/s)
+  step 1250/3051 train 2.1439 val 2.1131 (155,731 tok/s)
+  step 1500/3051 train 2.0598 val 2.0503 (156,644 tok/s)
+  step 1750/3051 train 2.0065 val 1.9819 (157,830 tok/s)
+  step 2000/3051 train 1.9161 val 1.9217 (158,327 tok/s)
+  step 2250/3051 train 1.8632 val 1.8629 (159,693 tok/s)
+  step 2500/3051 train 1.8326 val 1.8086 (159,559 tok/s)
+  step 2750/3051 train 1.7657 val 1.7687 (159,252 tok/s)
+  step 3000/3051 train 1.7444 val 1.7413 (158,652 tok/s)
+  step 3051/3051 train 1.7347 val 1.7371 (158,520 tok/s)
+[done] muon_w256_lr1.562e-02_s0: final val 1.7371 in 5.3 min
+[sweep] 30/64 in 1.86 h; ~2.11 h left (rough: later runs may be wider)
+
+=== 31/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w256_lr3.125e-02_s0: 17.73M params (4.72M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 2.8788 val 2.8261 (137,963 tok/s)
+  step 500/3051 train 2.5744 val 2.5339 (152,161 tok/s)
+  step 750/3051 train 2.4149 val 2.4039 (154,491 tok/s)
+  step 1000/3051 train 2.3262 val 2.3182 (154,204 tok/s)
+  step 1250/3051 train 2.2729 val 2.2392 (153,454 tok/s)
+  step 1500/3051 train 2.1835 val 2.1689 (154,809 tok/s)
+  step 1750/3051 train 2.1228 val 2.0940 (155,113 tok/s)
+  step 2000/3051 train 2.0188 val 2.0203 (157,046 tok/s)
+  step 2250/3051 train 1.9520 val 1.9500 (157,217 tok/s)
+  step 2500/3051 train 1.9042 val 1.8763 (158,252 tok/s)
+  step 2750/3051 train 1.8219 val 1.8215 (159,132 tok/s)
+  step 3000/3051 train 1.7882 val 1.7848 (160,077 tok/s)
+  step 3051/3051 train 1.7779 val 1.7801 (160,020 tok/s)
+[done] muon_w256_lr3.125e-02_s0: final val 1.7801 in 5.2 min
+[sweep] 31/64 in 1.95 h; ~2.07 h left (rough: later runs may be wider)
+
+=== 32/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w256_lr6.250e-02_s0: 17.73M params (4.72M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 2.9547 val 2.9032 (142,469 tok/s)
+  step 500/3051 train 2.8426 val 2.8175 (151,280 tok/s)
+  step 750/3051 train 2.8549 val 2.8477 (155,087 tok/s)
+  step 1000/3051 train 2.8403 val 2.8310 (155,266 tok/s)
+  step 1250/3051 train 2.7878 val 2.7471 (156,677 tok/s)
+  step 1500/3051 train 2.6995 val 2.6909 (157,571 tok/s)
+  step 1750/3051 train 2.6336 val 2.6115 (159,265 tok/s)
+  step 2000/3051 train 2.5149 val 2.5150 (159,920 tok/s)
+  step 2250/3051 train 2.3993 val 2.3897 (159,731 tok/s)
+  step 2500/3051 train 2.3166 val 2.2827 (158,961 tok/s)
+  step 2750/3051 train 2.1956 val 2.1870 (158,255 tok/s)
+  step 3000/3051 train 2.1331 val 2.1242 (157,905 tok/s)
+  step 3051/3051 train 2.1212 val 2.1160 (157,645 tok/s)
+[done] muon_w256_lr6.250e-02_s0: final val 2.1160 in 5.3 min
+[sweep] 32/64 in 2.03 h; ~2.03 h left (rough: later runs may be wider)
+
+=== 33/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w384_lr4.883e-04_s0: 30.14M params (10.62M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.6645 val 3.5624 (103,151 tok/s)
+  step 500/3051 train 2.9549 val 2.8950 (122,656 tok/s)
+  step 750/3051 train 2.5876 val 2.5640 (130,906 tok/s)
+  step 1000/3051 train 2.3822 val 2.3726 (135,495 tok/s)
+  step 1250/3051 train 2.2728 val 2.2398 (138,405 tok/s)
+  step 1500/3051 train 2.1605 val 2.1500 (140,332 tok/s)
+  step 1750/3051 train 2.1005 val 2.0744 (141,720 tok/s)
+  step 2000/3051 train 2.0148 val 2.0195 (142,786 tok/s)
+  step 2250/3051 train 1.9764 val 1.9764 (143,625 tok/s)
+  step 2500/3051 train 1.9700 val 1.9449 (144,315 tok/s)
+  step 2750/3051 train 1.9202 val 1.9195 (144,870 tok/s)
+  step 3000/3051 train 1.9108 val 1.9050 (145,335 tok/s)
+  step 3051/3051 train 1.9035 val 1.9028 (144,959 tok/s)
+[done] adamw_w384_lr4.883e-04_s0: final val 1.9028 in 5.7 min
+[sweep] 33/64 in 2.13 h; ~2.00 h left (rough: later runs may be wider)
+
+=== 34/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w384_lr9.766e-04_s0: 30.14M params (10.62M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.4432 val 3.3466 (135,341 tok/s)
+  step 500/3051 train 2.7601 val 2.7061 (142,638 tok/s)
+  step 750/3051 train 2.4304 val 2.4109 (145,252 tok/s)
+  step 1000/3051 train 2.2589 val 2.2511 (146,583 tok/s)
+  step 1250/3051 train 2.1683 val 2.1359 (147,382 tok/s)
+  step 1500/3051 train 2.0646 val 2.0522 (147,929 tok/s)
+  step 1750/3051 train 2.0067 val 1.9849 (148,341 tok/s)
+  step 2000/3051 train 1.9232 val 1.9270 (148,628 tok/s)
+  step 2250/3051 train 1.8831 val 1.8868 (148,625 tok/s)
+  step 2500/3051 train 1.8740 val 1.8506 (148,826 tok/s)
+  step 2750/3051 train 1.8242 val 1.8244 (149,004 tok/s)
+  step 3000/3051 train 1.8124 val 1.8084 (149,147 tok/s)
+  step 3051/3051 train 1.8054 val 1.8067 (148,677 tok/s)
+[done] adamw_w384_lr9.766e-04_s0: final val 1.8067 in 5.6 min
+[sweep] 34/64 in 2.23 h; ~1.96 h left (rough: later runs may be wider)
+
+=== 35/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w384_lr1.953e-03_s0: 30.14M params (10.62M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.2923 val 3.1931 (135,309 tok/s)
+  step 500/3051 train 2.6757 val 2.6166 (142,590 tok/s)
+  step 750/3051 train 2.3804 val 2.3599 (145,202 tok/s)
+  step 1000/3051 train 2.2261 val 2.2175 (146,516 tok/s)
+  step 1250/3051 train 2.1425 val 2.1119 (147,311 tok/s)
+  step 1500/3051 train 2.0447 val 2.0339 (147,857 tok/s)
+  step 1750/3051 train 1.9832 val 1.9605 (148,266 tok/s)
+  step 2000/3051 train 1.8944 val 1.9019 (148,547 tok/s)
+  step 2250/3051 train 1.8520 val 1.8567 (148,778 tok/s)
+  step 2500/3051 train 1.8393 val 1.8165 (148,972 tok/s)
+  step 2750/3051 train 1.7865 val 1.7887 (149,121 tok/s)
+  step 3000/3051 train 1.7737 val 1.7718 (149,239 tok/s)
+  step 3051/3051 train 1.7658 val 1.7687 (148,768 tok/s)
+[done] adamw_w384_lr1.953e-03_s0: final val 1.7687 in 5.6 min
+[sweep] 35/64 in 2.32 h; ~1.92 h left (rough: later runs may be wider)
+
+=== 36/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w384_lr3.906e-03_s0: 30.14M params (10.62M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.3379 val 3.2490 (135,376 tok/s)
+  step 500/3051 train 2.7001 val 2.6465 (143,011 tok/s)
+  step 750/3051 train 2.4124 val 2.3953 (145,455 tok/s)
+  step 1000/3051 train 2.2586 val 2.2539 (146,716 tok/s)
+  step 1250/3051 train 2.1733 val 2.1385 (147,469 tok/s)
+  step 1500/3051 train 2.0694 val 2.0557 (147,993 tok/s)
+  step 1750/3051 train 2.0025 val 1.9808 (148,373 tok/s)
+  step 2000/3051 train 1.9114 val 1.9168 (148,660 tok/s)
+  step 2250/3051 train 1.8637 val 1.8660 (148,866 tok/s)
+  step 2500/3051 train 1.8451 val 1.8224 (149,051 tok/s)
+  step 2750/3051 train 1.7871 val 1.7908 (149,192 tok/s)
+  step 3000/3051 train 1.7740 val 1.7713 (149,308 tok/s)
+  step 3051/3051 train 1.7651 val 1.7675 (148,835 tok/s)
+[done] adamw_w384_lr3.906e-03_s0: final val 1.7675 in 5.6 min
+[sweep] 36/64 in 2.41 h; ~1.88 h left (rough: later runs may be wider)
+
+=== 37/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w384_lr7.812e-03_s0: 30.14M params (10.62M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.6965 val 3.6342 (135,469 tok/s)
+  step 500/3051 train 3.7983 val 3.7417 (143,131 tok/s)
+  step 750/3051 train 3.8161 val 3.8028 (145,887 tok/s)
+  step 1000/3051 train 3.7259 val 3.7093 (147,303 tok/s)
+  step 1250/3051 train 3.6586 val 3.6002 (148,152 tok/s)
+  step 1500/3051 train 3.6792 val 3.7510 (148,730 tok/s)
+  step 1750/3051 train 3.5505 val 3.5345 (149,131 tok/s)
+  step 2000/3051 train 3.4833 val 3.4564 (149,439 tok/s)
+  step 2250/3051 train 3.3947 val 3.3913 (149,682 tok/s)
+  step 2500/3051 train 3.3328 val 3.3001 (149,886 tok/s)
+  step 2750/3051 train 3.2432 val 3.2362 (150,052 tok/s)
+  step 3000/3051 train 3.2122 val 3.2006 (150,186 tok/s)
+  step 3051/3051 train 3.1976 val 3.1901 (149,691 tok/s)
+[done] adamw_w384_lr7.812e-03_s0: final val 3.1901 in 5.6 min
+[sweep] 37/64 in 2.51 h; ~1.83 h left (rough: later runs may be wider)
+
+=== 38/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w384_lr1.562e-02_s0: 30.14M params (10.62M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 4.4816 val 4.4772 (135,528 tok/s)
+  step 500/3051 train 4.5697 val 4.5193 (142,654 tok/s)
+  step 750/3051 train 4.6935 val 4.6846 (145,242 tok/s)
+  step 1000/3051 train 4.6732 val 4.6590 (146,547 tok/s)
+  step 1250/3051 train 4.5741 val 4.5311 (147,337 tok/s)
+  step 1500/3051 train 4.4724 val 4.4607 (147,870 tok/s)
+  step 1750/3051 train 4.3901 val 4.3590 (148,247 tok/s)
+  step 2000/3051 train 4.3587 val 4.3326 (148,525 tok/s)
+  step 2250/3051 train 4.2514 val 4.2476 (148,751 tok/s)
+  step 2500/3051 train 4.1781 val 4.1421 (148,935 tok/s)
+  step 2750/3051 train 4.0867 val 4.0786 (149,082 tok/s)
+  step 3000/3051 train 4.0470 val 4.0376 (149,199 tok/s)
+  step 3051/3051 train 4.0352 val 4.0272 (148,727 tok/s)
+[done] adamw_w384_lr1.562e-02_s0: final val 4.0272 in 5.6 min
+[sweep] 38/64 in 2.60 h; ~1.78 h left (rough: later runs may be wider)
+
+=== 39/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w384_lr3.125e-02_s0: 30.14M params (10.62M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 4.7025 val 4.7056 (135,621 tok/s)
+  step 500/3051 train 4.9049 val 4.9059 (142,689 tok/s)
+  step 750/3051 train 5.0233 val 5.0137 (145,219 tok/s)
+  step 1000/3051 train 4.9848 val 4.9509 (146,518 tok/s)
+  step 1250/3051 train 4.8932 val 4.8761 (147,300 tok/s)
+  step 1500/3051 train 4.8765 val 4.8451 (147,846 tok/s)
+  step 1750/3051 train 4.8218 val 4.7862 (148,240 tok/s)
+  step 2000/3051 train 4.6456 val 4.6276 (148,538 tok/s)
+  step 2250/3051 train 4.5040 val 4.4894 (148,769 tok/s)
+  step 2500/3051 train 4.4062 val 4.3841 (148,945 tok/s)
+  step 2750/3051 train 4.2809 val 4.2703 (149,087 tok/s)
+  step 3000/3051 train 4.2016 val 4.1902 (149,208 tok/s)
+  step 3051/3051 train 4.2011 val 4.1902 (148,738 tok/s)
+[done] adamw_w384_lr3.125e-02_s0: final val 4.1902 in 5.6 min
+[sweep] 39/64 in 2.70 h; ~1.73 h left (rough: later runs may be wider)
+
+=== 40/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w384_lr6.250e-02_s0: 30.14M params (10.62M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 5.1203 val 5.1045 (135,471 tok/s)
+  step 500/3051 train 5.2196 val 5.2357 (142,607 tok/s)
+  step 750/3051 train 5.3142 val 5.3230 (145,160 tok/s)
+  step 1000/3051 train 5.3253 val 5.3365 (146,465 tok/s)
+  step 1250/3051 train 5.3130 val 5.2910 (147,251 tok/s)
+  step 1500/3051 train 5.2300 val 5.1923 (147,790 tok/s)
+  step 1750/3051 train 5.2047 val 5.1611 (148,161 tok/s)
+  step 2000/3051 train 5.0929 val 5.0688 (148,453 tok/s)
+  step 2250/3051 train 4.9239 val 4.9020 (148,699 tok/s)
+  step 2500/3051 train 4.8111 val 4.7895 (148,881 tok/s)
+  step 2750/3051 train 4.6807 val 4.6559 (149,035 tok/s)
+  step 3000/3051 train 4.6330 val 4.6195 (149,156 tok/s)
+  step 3051/3051 train 4.6085 val 4.5838 (148,685 tok/s)
+[done] adamw_w384_lr6.250e-02_s0: final val 4.5838 in 5.6 min
+[sweep] 40/64 in 2.79 h; ~1.68 h left (rough: later runs may be wider)
+
+=== 41/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w384_lr4.883e-04_s0: 30.14M params (10.62M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.6373 val 3.5564 (104,414 tok/s)
+  step 500/3051 train 2.8521 val 2.7805 (111,143 tok/s)
+  step 750/3051 train 2.4354 val 2.4117 (115,564 tok/s)
+  step 1000/3051 train 2.2316 val 2.2202 (116,667 tok/s)
+  step 1250/3051 train 2.1307 val 2.0990 (115,482 tok/s)
+  step 1500/3051 train 2.0289 val 2.0173 (115,801 tok/s)
+  step 1750/3051 train 1.9755 val 1.9532 (115,158 tok/s)
+  step 2000/3051 train 1.8980 val 1.9058 (114,898 tok/s)
+  step 2250/3051 train 1.8663 val 1.8685 (115,191 tok/s)
+  step 2500/3051 train 1.8645 val 1.8404 (115,556 tok/s)
+  step 2750/3051 train 1.8196 val 1.8209 (115,830 tok/s)
+  step 3000/3051 train 1.8122 val 1.8080 (115,655 tok/s)
+  step 3051/3051 train 1.8042 val 1.8060 (115,498 tok/s)
+[done] muon_w384_lr4.883e-04_s0: final val 1.8060 in 7.2 min
+[sweep] 41/64 in 2.91 h; ~1.63 h left (rough: later runs may be wider)
+
+=== 42/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w384_lr9.766e-04_s0: 30.14M params (10.62M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.3570 val 3.2464 (112,758 tok/s)
+  step 500/3051 train 2.5332 val 2.4726 (116,274 tok/s)
+  step 750/3051 train 2.2080 val 2.1966 (118,167 tok/s)
+  step 1000/3051 train 2.0668 val 2.0592 (119,173 tok/s)
+  step 1250/3051 train 1.9966 val 1.9710 (118,777 tok/s)
+  step 1500/3051 train 1.9120 val 1.9043 (117,165 tok/s)
+  step 1750/3051 train 1.8641 val 1.8476 (116,546 tok/s)
+  step 2000/3051 train 1.7912 val 1.8033 (115,881 tok/s)
+  step 2250/3051 train 1.7610 val 1.7654 (115,889 tok/s)
+  step 2500/3051 train 1.7575 val 1.7370 (115,407 tok/s)
+  step 2750/3051 train 1.7117 val 1.7161 (115,288 tok/s)
+  step 3000/3051 train 1.7036 val 1.7028 (115,494 tok/s)
+  step 3051/3051 train 1.6968 val 1.7002 (115,338 tok/s)
+[done] muon_w384_lr9.766e-04_s0: final val 1.7002 in 7.2 min
+[sweep] 42/64 in 3.03 h; ~1.59 h left (rough: later runs may be wider)
+
+=== 43/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w384_lr1.953e-03_s0: 30.14M params (10.62M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.0784 val 2.9512 (106,136 tok/s)
+  step 500/3051 train 2.3717 val 2.3243 (109,131 tok/s)
+  step 750/3051 train 2.1319 val 2.1213 (110,637 tok/s)
+  step 1000/3051 train 2.0208 val 2.0160 (112,344 tok/s)
+  step 1250/3051 train 1.9622 val 1.9352 (112,835 tok/s)
+  step 1500/3051 train 1.8808 val 1.8730 (113,120 tok/s)
+  step 1750/3051 train 1.8319 val 1.8171 (113,545 tok/s)
+  step 2000/3051 train 1.7564 val 1.7692 (113,884 tok/s)
+  step 2250/3051 train 1.7234 val 1.7293 (114,115 tok/s)
+  step 2500/3051 train 1.7162 val 1.6969 (114,298 tok/s)
+  step 2750/3051 train 1.6665 val 1.6742 (115,196 tok/s)
+  step 3000/3051 train 1.6577 val 1.6584 (115,724 tok/s)
+  step 3051/3051 train 1.6502 val 1.6559 (115,507 tok/s)
+[done] muon_w384_lr1.953e-03_s0: final val 1.6559 in 7.2 min
+[sweep] 43/64 in 3.16 h; ~1.54 h left (rough: later runs may be wider)
+
+=== 44/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w384_lr3.906e-03_s0: 30.14M params (10.62M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 2.8706 val 2.7656 (112,436 tok/s)
+  step 500/3051 train 2.3505 val 2.3082 (116,974 tok/s)
+  step 750/3051 train 2.1410 val 2.1342 (117,760 tok/s)
+  step 1000/3051 train 2.0340 val 2.0280 (117,700 tok/s)
+  step 1250/3051 train 1.9769 val 1.9490 (117,329 tok/s)
+  step 1500/3051 train 1.8916 val 1.8852 (118,694 tok/s)
+  step 1750/3051 train 1.8405 val 1.8218 (117,630 tok/s)
+  step 2000/3051 train 1.7594 val 1.7710 (116,991 tok/s)
+  step 2250/3051 train 1.7207 val 1.7254 (116,493 tok/s)
+  step 2500/3051 train 1.7074 val 1.6881 (115,852 tok/s)
+  step 2750/3051 train 1.6537 val 1.6598 (115,379 tok/s)
+  step 3000/3051 train 1.6421 val 1.6430 (115,038 tok/s)
+  step 3051/3051 train 1.6326 val 1.6398 (114,894 tok/s)
+[done] muon_w384_lr3.906e-03_s0: final val 1.6398 in 7.3 min
+[sweep] 44/64 in 3.28 h; ~1.49 h left (rough: later runs may be wider)
+
+=== 45/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w384_lr7.812e-03_s0: 30.14M params (10.62M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 2.8031 val 2.7289 (106,634 tok/s)
+  step 500/3051 train 2.3863 val 2.3412 (109,437 tok/s)
+  step 750/3051 train 2.1830 val 2.1747 (110,984 tok/s)
+  step 1000/3051 train 2.0787 val 2.0722 (111,612 tok/s)
+  step 1250/3051 train 2.0210 val 1.9935 (112,588 tok/s)
+  step 1500/3051 train 1.9337 val 1.9264 (113,004 tok/s)
+  step 1750/3051 train 1.8798 val 1.8611 (114,258 tok/s)
+  step 2000/3051 train 1.7928 val 1.8023 (115,181 tok/s)
+  step 2250/3051 train 1.7480 val 1.7532 (115,965 tok/s)
+  step 2500/3051 train 1.7270 val 1.7080 (116,607 tok/s)
+  step 2750/3051 train 1.6682 val 1.6735 (116,540 tok/s)
+  step 3000/3051 train 1.6505 val 1.6517 (116,772 tok/s)
+  step 3051/3051 train 1.6425 val 1.6483 (116,512 tok/s)
+[done] muon_w384_lr7.812e-03_s0: final val 1.6483 in 7.2 min
+[sweep] 45/64 in 3.40 h; ~1.43 h left (rough: later runs may be wider)
+
+=== 46/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w384_lr1.562e-02_s0: 30.14M params (10.62M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 2.8063 val 2.7387 (103,452 tok/s)
+  step 500/3051 train 2.4625 val 2.4208 (109,853 tok/s)
+  step 750/3051 train 2.2774 val 2.2723 (111,207 tok/s)
+  step 1000/3051 train 2.1752 val 2.1645 (112,321 tok/s)
+  step 1250/3051 train 2.1164 val 2.0860 (114,829 tok/s)
+  step 1500/3051 train 2.0229 val 2.0111 (114,958 tok/s)
+  step 1750/3051 train 1.9626 val 1.9383 (115,990 tok/s)
+  step 2000/3051 train 1.8648 val 1.8708 (116,427 tok/s)
+  step 2250/3051 train 1.8067 val 1.8078 (115,945 tok/s)
+  step 2500/3051 train 1.7739 val 1.7507 (115,633 tok/s)
+  step 2750/3051 train 1.7012 val 1.7046 (114,953 tok/s)
+  step 3000/3051 train 1.6775 val 1.6758 (114,862 tok/s)
+  step 3051/3051 train 1.6664 val 1.6713 (114,757 tok/s)
+[done] muon_w384_lr1.562e-02_s0: final val 1.6713 in 7.3 min
+[sweep] 46/64 in 3.52 h; ~1.38 h left (rough: later runs may be wider)
+
+=== 47/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w384_lr3.125e-02_s0: 30.14M params (10.62M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 2.8380 val 2.7846 (110,986 tok/s)
+  step 500/3051 train 2.5945 val 2.5614 (114,189 tok/s)
+  step 750/3051 train 2.4999 val 2.4913 (117,172 tok/s)
+  step 1000/3051 train 2.4433 val 2.4407 (117,576 tok/s)
+  step 1250/3051 train 2.4029 val 2.3689 (118,417 tok/s)
+  step 1500/3051 train 2.2954 val 2.2829 (119,136 tok/s)
+  step 1750/3051 train 2.2073 val 2.1762 (118,670 tok/s)
+  step 2000/3051 train 2.0682 val 2.0682 (119,170 tok/s)
+  step 2250/3051 train 1.9776 val 1.9744 (119,620 tok/s)
+  step 2500/3051 train 1.9167 val 1.8904 (119,062 tok/s)
+  step 2750/3051 train 1.8208 val 1.8229 (119,190 tok/s)
+  step 3000/3051 train 1.7811 val 1.7804 (119,422 tok/s)
+  step 3051/3051 train 1.7714 val 1.7722 (119,058 tok/s)
+[done] muon_w384_lr3.125e-02_s0: final val 1.7722 in 7.0 min
+[sweep] 47/64 in 3.64 h; ~1.32 h left (rough: later runs may be wider)
+
+=== 48/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w384_lr6.250e-02_s0: 30.14M params (10.62M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 2.9398 val 2.8960 (112,574 tok/s)
+  step 500/3051 train 2.8194 val 2.7955 (116,204 tok/s)
+  step 750/3051 train 2.7950 val 2.7880 (116,762 tok/s)
+  step 1000/3051 train 2.8331 val 2.8436 (117,504 tok/s)
+  step 1250/3051 train 2.7667 val 2.7294 (117,291 tok/s)
+  step 1500/3051 train 2.6063 val 2.5949 (116,581 tok/s)
+  step 1750/3051 train 2.5089 val 2.4741 (116,768 tok/s)
+  step 2000/3051 train 2.3897 val 2.3826 (117,394 tok/s)
+  step 2250/3051 train 2.2977 val 2.2951 (118,013 tok/s)
+  step 2500/3051 train 2.2254 val 2.1904 (117,706 tok/s)
+  step 2750/3051 train 2.1089 val 2.1016 (118,071 tok/s)
+  step 3000/3051 train 2.0495 val 2.0426 (118,241 tok/s)
+  step 3051/3051 train 2.0355 val 2.0334 (117,995 tok/s)
+[done] muon_w384_lr6.250e-02_s0: final val 2.0334 in 7.1 min
+[sweep] 48/64 in 3.76 h; ~1.25 h left (rough: later runs may be wider)
+
+=== 49/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w512_lr4.883e-04_s0: 44.90M params (18.88M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.5104 val 3.4078 (101,245 tok/s)
+  step 500/3051 train 2.8123 val 2.7504 (105,631 tok/s)
+  step 750/3051 train 2.4642 val 2.4473 (107,178 tok/s)
+  step 1000/3051 train 2.2750 val 2.2644 (107,975 tok/s)
+  step 1250/3051 train 2.1760 val 2.1400 (108,456 tok/s)
+  step 1500/3051 train 2.0689 val 2.0579 (108,786 tok/s)
+  step 1750/3051 train 2.0084 val 1.9877 (109,017 tok/s)
+  step 2000/3051 train 1.9256 val 1.9324 (109,190 tok/s)
+  step 2250/3051 train 1.8877 val 1.8901 (109,326 tok/s)
+  step 2500/3051 train 1.8796 val 1.8563 (109,440 tok/s)
+  step 2750/3051 train 1.8304 val 1.8316 (109,528 tok/s)
+  step 3000/3051 train 1.8199 val 1.8165 (109,604 tok/s)
+  step 3051/3051 train 1.8127 val 1.8144 (109,272 tok/s)
+[done] adamw_w512_lr4.883e-04_s0: final val 1.8144 in 7.6 min
+[sweep] 49/64 in 3.88 h; ~1.19 h left (rough: later runs may be wider)
+
+=== 50/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w512_lr9.766e-04_s0: 44.90M params (18.88M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.3048 val 3.2074 (101,007 tok/s)
+  step 500/3051 train 2.6500 val 2.5940 (105,517 tok/s)
+  step 750/3051 train 2.3475 val 2.3323 (107,103 tok/s)
+  step 1000/3051 train 2.1929 val 2.1836 (107,915 tok/s)
+  step 1250/3051 train 2.1089 val 2.0794 (108,408 tok/s)
+  step 1500/3051 train 2.0077 val 1.9995 (108,743 tok/s)
+  step 1750/3051 train 1.9490 val 1.9267 (108,980 tok/s)
+  step 2000/3051 train 1.8609 val 1.8719 (109,160 tok/s)
+  step 2250/3051 train 1.8212 val 1.8248 (109,299 tok/s)
+  step 2500/3051 train 1.8108 val 1.7888 (109,408 tok/s)
+  step 2750/3051 train 1.7594 val 1.7632 (109,504 tok/s)
+  step 3000/3051 train 1.7475 val 1.7464 (109,579 tok/s)
+  step 3051/3051 train 1.7384 val 1.7433 (109,249 tok/s)
+[done] adamw_w512_lr9.766e-04_s0: final val 1.7433 in 7.6 min
+[sweep] 50/64 in 4.01 h; ~1.12 h left (rough: later runs may be wider)
+
+=== 51/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w512_lr1.953e-03_s0: 44.90M params (18.88M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.2093 val 3.1004 (100,969 tok/s)
+  step 500/3051 train 2.6201 val 2.5676 (105,487 tok/s)
+  step 750/3051 train 2.3513 val 2.3402 (107,086 tok/s)
+  step 1000/3051 train 2.2023 val 2.1967 (107,891 tok/s)
+  step 1250/3051 train 2.1185 val 2.0861 (108,392 tok/s)
+  step 1500/3051 train 2.0119 val 2.0029 (108,723 tok/s)
+  step 1750/3051 train 1.9475 val 1.9264 (108,963 tok/s)
+  step 2000/3051 train 1.8538 val 1.8629 (109,146 tok/s)
+  step 2250/3051 train 1.8102 val 1.8148 (109,281 tok/s)
+  step 2500/3051 train 1.7950 val 1.7713 (109,397 tok/s)
+  step 2750/3051 train 1.7386 val 1.7420 (109,491 tok/s)
+  step 3000/3051 train 1.7252 val 1.7244 (109,566 tok/s)
+  step 3051/3051 train 1.7177 val 1.7213 (109,234 tok/s)
+[done] adamw_w512_lr1.953e-03_s0: final val 1.7213 in 7.6 min
+[sweep] 51/64 in 4.14 h; ~1.06 h left (rough: later runs may be wider)
+
+=== 52/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w512_lr3.906e-03_s0: 44.90M params (18.88M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.3071 val 3.1836 (100,825 tok/s)
+  step 500/3051 train 2.7336 val 2.6818 (105,417 tok/s)
+  step 750/3051 train 2.4897 val 2.4767 (107,023 tok/s)
+  step 1000/3051 train 2.3301 val 2.3179 (107,852 tok/s)
+  step 1250/3051 train 2.2329 val 2.1991 (108,356 tok/s)
+  step 1500/3051 train 2.1156 val 2.1027 (108,698 tok/s)
+  step 1750/3051 train 2.0445 val 2.0216 (108,941 tok/s)
+  step 2000/3051 train 1.9447 val 1.9517 (109,125 tok/s)
+  step 2250/3051 train 1.8938 val 1.8956 (109,272 tok/s)
+  step 2500/3051 train 1.8728 val 1.8494 (109,390 tok/s)
+  step 2750/3051 train 1.8138 val 1.8149 (109,480 tok/s)
+  step 3000/3051 train 1.7962 val 1.7945 (109,558 tok/s)
+  step 3051/3051 train 1.7884 val 1.7909 (109,227 tok/s)
+[done] adamw_w512_lr3.906e-03_s0: final val 1.7909 in 7.6 min
+[sweep] 52/64 in 4.27 h; ~0.99 h left (rough: later runs may be wider)
+
+=== 53/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w512_lr7.812e-03_s0: 44.90M params (18.88M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.8129 val 3.8592 (100,837 tok/s)
+  step 500/3051 train 4.0587 val 4.0746 (105,410 tok/s)
+  step 750/3051 train 4.0641 val 4.0715 (107,028 tok/s)
+  step 1000/3051 train 4.1562 val 4.1699 (107,862 tok/s)
+  step 1250/3051 train 4.1154 val 4.0888 (108,366 tok/s)
+  step 1500/3051 train 4.0084 val 3.9867 (108,707 tok/s)
+  step 1750/3051 train 3.8985 val 3.8886 (108,955 tok/s)
+  step 2000/3051 train 3.8105 val 3.8047 (109,140 tok/s)
+  step 2250/3051 train 3.7299 val 3.7356 (109,286 tok/s)
+  step 2500/3051 train 3.7090 val 3.6856 (109,402 tok/s)
+  step 2750/3051 train 3.6402 val 3.6298 (109,496 tok/s)
+  step 3000/3051 train 3.6153 val 3.6039 (109,576 tok/s)
+  step 3051/3051 train 3.6092 val 3.5986 (109,245 tok/s)
+[done] adamw_w512_lr7.812e-03_s0: final val 3.5986 in 7.6 min
+[sweep] 53/64 in 4.40 h; ~0.91 h left (rough: later runs may be wider)
+
+=== 54/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w512_lr1.562e-02_s0: 44.90M params (18.88M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 4.6520 val 4.6852 (100,742 tok/s)
+  step 500/3051 train 4.7950 val 4.9281 (105,375 tok/s)
+  step 750/3051 train 4.8351 val 4.7881 (107,022 tok/s)
+  step 1000/3051 train 4.8603 val 4.8076 (107,850 tok/s)
+  step 1250/3051 train 4.8498 val 4.7927 (108,367 tok/s)
+  step 1500/3051 train 4.6893 val 4.7084 (108,701 tok/s)
+  step 1750/3051 train 4.6608 val 4.6186 (108,947 tok/s)
+  step 2000/3051 train 4.5083 val 4.4889 (109,133 tok/s)
+  step 2250/3051 train 4.3598 val 4.3384 (109,277 tok/s)
+  step 2500/3051 train 4.2654 val 4.2300 (109,391 tok/s)
+  step 2750/3051 train 4.1681 val 4.1578 (109,486 tok/s)
+  step 3000/3051 train 4.1026 val 4.0982 (109,565 tok/s)
+  step 3051/3051 train 4.1017 val 4.0939 (109,235 tok/s)
+[done] adamw_w512_lr1.562e-02_s0: final val 4.0939 in 7.6 min
+[sweep] 54/64 in 4.53 h; ~0.84 h left (rough: later runs may be wider)
+
+=== 55/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w512_lr3.125e-02_s0: 44.90M params (18.88M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 4.7976 val 4.7841 (101,114 tok/s)
+  step 500/3051 train 5.0121 val 5.0211 (105,728 tok/s)
+  step 750/3051 train 5.0550 val 5.0881 (107,369 tok/s)
+  step 1000/3051 train 5.0858 val 5.0692 (108,215 tok/s)
+  step 1250/3051 train 5.0254 val 5.0146 (108,721 tok/s)
+  step 1500/3051 train 4.8972 val 4.9043 (109,060 tok/s)
+  step 1750/3051 train 4.8531 val 4.8645 (109,308 tok/s)
+  step 2000/3051 train 4.7242 val 4.7322 (109,494 tok/s)
+  step 2250/3051 train 4.6173 val 4.5933 (109,639 tok/s)
+  step 2500/3051 train 4.5358 val 4.5067 (109,750 tok/s)
+  step 2750/3051 train 4.4269 val 4.4172 (109,841 tok/s)
+  step 3000/3051 train 4.3665 val 4.3590 (109,921 tok/s)
+  step 3051/3051 train 4.3522 val 4.3315 (109,585 tok/s)
+[done] adamw_w512_lr3.125e-02_s0: final val 4.3315 in 7.6 min
+[sweep] 55/64 in 4.65 h; ~0.76 h left (rough: later runs may be wider)
+
+=== 56/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] adamw_w512_lr6.250e-02_s0: 44.90M params (18.88M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 5.3274 val 5.3017 (100,916 tok/s)
+  step 500/3051 train 5.5128 val 5.4910 (105,629 tok/s)
+  step 750/3051 train 5.3877 val 5.3600 (107,301 tok/s)
+  step 1000/3051 train 5.4811 val 5.4519 (108,055 tok/s)
+  step 1250/3051 train 5.4602 val 5.4288 (108,513 tok/s)
+  step 1500/3051 train 5.4418 val 5.4040 (108,825 tok/s)
+  step 1750/3051 train 5.4084 val 5.3959 (109,043 tok/s)
+  step 2000/3051 train 5.2448 val 5.2301 (109,204 tok/s)
+  step 2250/3051 train 5.0877 val 5.0554 (109,338 tok/s)
+  step 2500/3051 train 5.0187 val 4.9884 (109,440 tok/s)
+  step 2750/3051 train 4.8023 val 4.7769 (109,522 tok/s)
+  step 3000/3051 train 4.6613 val 4.6467 (109,594 tok/s)
+  step 3051/3051 train 4.6457 val 4.6231 (109,262 tok/s)
+[done] adamw_w512_lr6.250e-02_s0: final val 4.6231 in 7.6 min
+[sweep] 56/64 in 4.78 h; ~0.68 h left (rough: later runs may be wider)
+
+=== 57/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w512_lr4.883e-04_s0: 44.90M params (18.88M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.4991 val 3.4057 (88,046 tok/s)
+  step 500/3051 train 2.6840 val 2.6158 (90,334 tok/s)
+  step 750/3051 train 2.2876 val 2.2696 (91,353 tok/s)
+  step 1000/3051 train 2.1072 val 2.0991 (92,502 tok/s)
+  step 1250/3051 train 2.0215 val 1.9927 (92,596 tok/s)
+  step 1500/3051 train 1.9285 val 1.9191 (92,919 tok/s)
+  step 1750/3051 train 1.8782 val 1.8596 (93,141 tok/s)
+  step 2000/3051 train 1.8029 val 1.8137 (93,136 tok/s)
+  step 2250/3051 train 1.7724 val 1.7773 (93,324 tok/s)
+  step 2500/3051 train 1.7701 val 1.7493 (93,551 tok/s)
+  step 2750/3051 train 1.7249 val 1.7296 (93,826 tok/s)
+  step 3000/3051 train 1.7175 val 1.7167 (93,872 tok/s)
+  step 3051/3051 train 1.7108 val 1.7145 (93,607 tok/s)
+[done] muon_w512_lr4.883e-04_s0: final val 1.7145 in 8.9 min
+[sweep] 57/64 in 4.93 h; ~0.61 h left (rough: later runs may be wider)
+
+=== 58/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w512_lr9.766e-04_s0: 44.90M params (18.88M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.2212 val 3.1084 (88,840 tok/s)
+  step 500/3051 train 2.4062 val 2.3474 (90,555 tok/s)
+  step 750/3051 train 2.1211 val 2.1110 (92,009 tok/s)
+  step 1000/3051 train 1.9966 val 1.9902 (92,325 tok/s)
+  step 1250/3051 train 1.9329 val 1.9078 (92,325 tok/s)
+  step 1500/3051 train 1.8489 val 1.8427 (92,164 tok/s)
+  step 1750/3051 train 1.8027 val 1.7867 (92,339 tok/s)
+  step 2000/3051 train 1.7272 val 1.7410 (92,557 tok/s)
+  step 2250/3051 train 1.6965 val 1.7043 (92,687 tok/s)
+  step 2500/3051 train 1.6922 val 1.6729 (92,941 tok/s)
+  step 2750/3051 train 1.6449 val 1.6523 (92,892 tok/s)
+  step 3000/3051 train 1.6362 val 1.6381 (92,850 tok/s)
+  step 3051/3051 train 1.6282 val 1.6360 (92,596 tok/s)
+[done] muon_w512_lr9.766e-04_s0: final val 1.6360 in 9.0 min
+[sweep] 58/64 in 5.08 h; ~0.53 h left (rough: later runs may be wider)
+
+=== 59/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w512_lr1.953e-03_s0: 44.90M params (18.88M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 2.9484 val 2.8304 (87,149 tok/s)
+  step 500/3051 train 2.3087 val 2.2653 (90,681 tok/s)
+  step 750/3051 train 2.0891 val 2.0846 (90,517 tok/s)
+  step 1000/3051 train 1.9812 val 1.9776 (91,613 tok/s)
+  step 1250/3051 train 1.9240 val 1.8986 (91,763 tok/s)
+  step 1500/3051 train 1.8407 val 1.8357 (92,050 tok/s)
+  step 1750/3051 train 1.7906 val 1.7748 (91,920 tok/s)
+  step 2000/3051 train 1.7110 val 1.7239 (91,922 tok/s)
+  step 2250/3051 train 1.6751 val 1.6832 (92,199 tok/s)
+  step 2500/3051 train 1.6667 val 1.6486 (92,346 tok/s)
+  step 2750/3051 train 1.6165 val 1.6242 (92,334 tok/s)
+  step 3000/3051 train 1.6052 val 1.6085 (92,491 tok/s)
+  step 3051/3051 train 1.5976 val 1.6057 (92,351 tok/s)
+[done] muon_w512_lr1.953e-03_s0: final val 1.6057 in 9.0 min
+[sweep] 59/64 in 5.23 h; ~0.44 h left (rough: later runs may be wider)
+
+=== 60/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w512_lr3.906e-03_s0: 44.90M params (18.88M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 2.7693 val 2.6823 (86,760 tok/s)
+  step 500/3051 train 2.3271 val 2.2871 (91,183 tok/s)
+  step 750/3051 train 2.1202 val 2.1151 (91,586 tok/s)
+  step 1000/3051 train 2.0123 val 2.0077 (92,252 tok/s)
+  step 1250/3051 train 1.9531 val 1.9263 (92,180 tok/s)
+  step 1500/3051 train 1.8656 val 1.8575 (92,376 tok/s)
+  step 1750/3051 train 1.8106 val 1.7944 (92,420 tok/s)
+  step 2000/3051 train 1.7284 val 1.7389 (92,879 tok/s)
+  step 2250/3051 train 1.6862 val 1.6929 (93,057 tok/s)
+  step 2500/3051 train 1.6708 val 1.6539 (93,020 tok/s)
+  step 2750/3051 train 1.6164 val 1.6252 (93,093 tok/s)
+  step 3000/3051 train 1.6024 val 1.6069 (93,318 tok/s)
+  step 3051/3051 train 1.5928 val 1.6034 (93,136 tok/s)
+[done] muon_w512_lr3.906e-03_s0: final val 1.6034 in 8.9 min
+[sweep] 60/64 in 5.38 h; ~0.36 h left (rough: later runs may be wider)
+
+=== 61/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w512_lr7.812e-03_s0: 44.90M params (18.88M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 2.7696 val 2.6978 (84,776 tok/s)
+  step 500/3051 train 2.3736 val 2.3343 (88,170 tok/s)
+  step 750/3051 train 2.1729 val 2.1652 (89,317 tok/s)
+  step 1000/3051 train 2.0609 val 2.0541 (91,000 tok/s)
+  step 1250/3051 train 2.0001 val 1.9726 (91,924 tok/s)
+  step 1500/3051 train 1.9096 val 1.9025 (92,682 tok/s)
+  step 1750/3051 train 1.8530 val 1.8326 (92,758 tok/s)
+  step 2000/3051 train 1.7619 val 1.7732 (93,204 tok/s)
+  step 2250/3051 train 1.7144 val 1.7203 (93,376 tok/s)
+  step 2500/3051 train 1.6925 val 1.6741 (93,434 tok/s)
+  step 2750/3051 train 1.6312 val 1.6377 (93,513 tok/s)
+  step 3000/3051 train 1.6128 val 1.6155 (93,534 tok/s)
+  step 3051/3051 train 1.6020 val 1.6114 (93,355 tok/s)
+[done] muon_w512_lr7.812e-03_s0: final val 1.6114 in 8.9 min
+[sweep] 61/64 in 5.53 h; ~0.27 h left (rough: later runs may be wider)
+
+=== 62/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w512_lr1.562e-02_s0: 44.90M params (18.88M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 2.7802 val 2.7168 (85,751 tok/s)
+  step 500/3051 train 2.4660 val 2.4308 (89,118 tok/s)
+  step 750/3051 train 2.3128 val 2.3042 (90,857 tok/s)
+  step 1000/3051 train 2.2134 val 2.2077 (91,354 tok/s)
+  step 1250/3051 train 2.1449 val 2.1121 (91,758 tok/s)
+  step 1500/3051 train 2.0384 val 2.0268 (92,278 tok/s)
+  step 1750/3051 train 1.9665 val 1.9451 (91,936 tok/s)
+  step 2000/3051 train 1.8619 val 1.8702 (92,058 tok/s)
+  step 2250/3051 train 1.7983 val 1.8015 (92,162 tok/s)
+  step 2500/3051 train 1.7619 val 1.7383 (92,650 tok/s)
+  step 2750/3051 train 1.6846 val 1.6888 (92,664 tok/s)
+  step 3000/3051 train 1.6577 val 1.6581 (92,829 tok/s)
+  step 3051/3051 train 1.6462 val 1.6538 (92,533 tok/s)
+[done] muon_w512_lr1.562e-02_s0: final val 1.6538 in 9.0 min
+[sweep] 62/64 in 5.69 h; ~0.18 h left (rough: later runs may be wider)
+
+=== 63/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w512_lr3.125e-02_s0: 44.90M params (18.88M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 2.8169 val 2.7651 (84,569 tok/s)
+  step 500/3051 train 2.5932 val 2.5581 (87,731 tok/s)
+  step 750/3051 train 2.5170 val 2.5138 (89,541 tok/s)
+  step 1000/3051 train 2.4842 val 2.4858 (90,380 tok/s)
+  step 1250/3051 train 2.4645 val 2.4309 (90,860 tok/s)
+  step 1500/3051 train 2.3873 val 2.3737 (91,098 tok/s)
+  step 1750/3051 train 2.3188 val 2.2870 (91,414 tok/s)
+  step 2000/3051 train 2.1936 val 2.1911 (91,714 tok/s)
+  step 2250/3051 train 2.0935 val 2.0883 (91,735 tok/s)
+  step 2500/3051 train 2.0171 val 1.9875 (92,004 tok/s)
+  step 2750/3051 train 1.9115 val 1.9081 (92,174 tok/s)
+  step 3000/3051 train 1.8582 val 1.8539 (92,067 tok/s)
+  step 3051/3051 train 1.8444 val 1.8454 (91,811 tok/s)
+[done] muon_w512_lr3.125e-02_s0: final val 1.8454 in 9.1 min
+[sweep] 63/64 in 5.84 h; ~0.09 h left (rough: later runs may be wider)
+
+=== 64/64 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_w512_lr6.250e-02_s0: 44.90M params (18.88M non-emb), 3051 steps x 16384 tok, device=cuda
+  step 250/3051 train 3.0981 val 3.0747 (85,195 tok/s)
+  step 500/3051 train 3.1160 val 3.1190 (89,623 tok/s)
+  step 750/3051 train 3.8877 val 3.9793 (91,469 tok/s)
+  step 1000/3051 train 4.1882 val 4.2094 (92,019 tok/s)
+  step 1250/3051 train 4.3810 val 4.3489 (92,998 tok/s)
+  step 1500/3051 train 4.2846 val 4.2876 (93,691 tok/s)
+  step 1750/3051 train 4.0615 val 4.0196 (93,771 tok/s)
+  step 2000/3051 train 3.9617 val 3.9744 (93,651 tok/s)
+  step 2250/3051 train 3.8482 val 3.8454 (93,617 tok/s)
+  step 2500/3051 train 3.8377 val 3.8119 (93,537 tok/s)
+  step 2750/3051 train 3.7893 val 3.8106 (93,682 tok/s)
+  step 3000/3051 train 3.7398 val 3.7255 (93,915 tok/s)
+  step 3051/3051 train 3.7191 val 3.7049 (93,755 tok/s)
+[done] muon_w512_lr6.250e-02_s0: final val 3.7049 in 8.9 min
+[sweep] 64/64 in 5.99 h; ~0.00 h left (rough: later runs may be wider)

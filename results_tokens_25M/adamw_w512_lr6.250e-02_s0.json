@@ -1,0 +1,132 @@
+{
+ "run_id": "adamw_w512_lr6.250e-02_s0",
+ "cfg": {
+  "opt": "adamw",
+  "width": 512,
+  "n_layer": 6,
+  "head_dim": 64,
+  "seq_len": 512,
+  "batch_size": 32,
+  "grad_accum": 1,
+  "tokens": 25000000,
+  "lr": 0.0625,
+  "adamw_lr": null,
+  "warmup_frac": 0.05,
+  "min_lr_frac": 0.1,
+  "weight_decay": 0.1,
+  "beta1": 0.9,
+  "beta2": 0.95,
+  "adam_eps": 1e-08,
+  "muon_momentum": 0.95,
+  "ns_steps": 5,
+  "grad_clip": 1.0,
+  "eval_interval": 250,
+  "eval_batches": 40,
+  "log_update_rms": true,
+  "seed": 0,
+  "data_dir": "data/tinystories",
+  "out_dir": "results_tokens_25M",
+  "compile": true,
+  "device": "auto",
+  "run_id": null
+ },
+ "compiled": true,
+ "n_params": 44898816,
+ "n_params_nonemb": 18881024,
+ "steps": 1525,
+ "tokens_per_step": 16384,
+ "diverged": false,
+ "final_val": 4.670692610740661,
+ "best_val": 4.670692610740661,
+ "curve": [
+  {
+   "step": 0,
+   "tokens": 0,
+   "train": null,
+   "val": 10.971728563308716
+  },
+  {
+   "step": 250,
+   "tokens": 4096000,
+   "train": 5.252779584107416,
+   "val": 5.258927035331726
+  },
+  {
+   "step": 500,
+   "tokens": 8192000,
+   "train": 5.384679387141623,
+   "val": 5.319258868694305
+  },
+  {
+   "step": 750,
+   "tokens": 12288000,
+   "train": 5.256371253301313,
+   "val": 5.238471019268036
+  },
+  {
+   "step": 1000,
+   "tokens": 16384000,
+   "train": 5.090699269231298,
+   "val": 5.089246106147766
+  },
+  {
+   "step": 1250,
+   "tokens": 20480000,
+   "train": 4.875658369798403,
+   "val": 4.842164599895478
+  },
+  {
+   "step": 1500,
+   "tokens": 24576000,
+   "train": 4.71144957497048,
+   "val": 4.682320392131805
+  },
+  {
+   "step": 1525,
+   "tokens": 24985600,
+   "train": 4.699743772406227,
+   "val": 4.670692610740661
+  }
+ ],
+ "update_rms": [
+  {
+   "step": 250,
+   "mean": 0.1555745280393952,
+   "median": 0.17041538599651307
+  },
+  {
+   "step": 500,
+   "mean": 0.12600530174812188,
+   "median": 0.12207088591946846
+  },
+  {
+   "step": 750,
+   "mean": 0.1992885920407078,
+   "median": 0.20546960618523757
+  },
+  {
+   "step": 1000,
+   "mean": 0.1498190694741365,
+   "median": 0.14614082475849344
+  },
+  {
+   "step": 1250,
+   "mean": 0.21742253354284397,
+   "median": 0.21345507407103523
+  },
+  {
+   "step": 1500,
+   "mean": 0.17552521806914057,
+   "median": 0.17267541980361867
+  },
+  {
+   "step": 1525,
+   "mean": 0.201409466275738,
+   "median": 0.2023744506118032
+  }
+ ],
+ "wall_time_s": 231.42019057273865,
+ "tok_per_s": 107966.3789843206,
+ "torch_version": "2.15.0+cu132",
+ "gpu": "NVIDIA GeForce RTX 3070 Ti"
+}
