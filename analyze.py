@@ -204,7 +204,8 @@ def figures(df, s, results_dir, fig_dir):
         ax.set_xlabel("peak learning rate")
         ax.set_title(OPT_LABEL[opt], fontsize=9)
     axs[0][0].set_ylabel("final validation loss (nats)")
-    axs[0][0].legend(title=f"width  (\u25b2 = above {yhi:.2f})", fontsize=7, title_fontsize=7, loc="lower right")
+    axs[0][-1].legend(title=f"width\n(\u25b2 = above {yhi:.2f})", fontsize=7, title_fontsize=7,
+                      loc="center left", bbox_to_anchor=(1.02, 0.5))
     save(fig, "fig1_loss_vs_lr")
     plt.close(fig)
 
@@ -267,7 +268,6 @@ def figures(df, s, results_dir, fig_dir):
     axs[0].set_ylim(ylo, ylo + 1.5)
     axs[1].set_xlabel("tokens (M)")
     axs[1].set_ylabel("hidden-matrix update RMS / lr")
-    axs[1].set_yscale("log")
     from matplotlib.lines import Line2D
     h = [Line2D([], [], color="k", ls="-", label="AdamW"), Line2D([], [], color="k", ls="--", label="Muon")]
     h += [Line2D([], [], color=wcol[w], label=f"d={w}") for w in widths]
