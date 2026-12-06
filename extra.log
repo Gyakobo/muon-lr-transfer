@@ -4831,3 +4831,250 @@ configs/8_tokens_100M.yaml: 48 runs, 0 done, 48 to go
 [sweep] 44/48 in 8.42 h; ~0.77 h left (rough: later runs may be wider)
 
 === 45/48 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_keller_w512_lr6.250e-02_s0: 44.90M params (18.88M non-emb), 6103 steps x 16384 tok, device=cuda
+  step 250/6103 train 2.9934 val 2.9220 (84,839 tok/s)
+  step 500/6103 train 2.5185 val 2.4666 (88,749 tok/s)
+  step 750/6103 train 2.3507 val 2.3432 (88,710 tok/s)
+  step 1000/6103 train 2.2871 val 2.2781 (90,114 tok/s)
+  step 1250/6103 train 2.2691 val 2.2393 (90,270 tok/s)
+  step 1500/6103 train 2.2185 val 2.2102 (90,873 tok/s)
+  step 1750/6103 train 2.1957 val 2.1710 (91,171 tok/s)
+  step 2000/6103 train 2.1423 val 2.1425 (91,589 tok/s)
+  step 2250/6103 train 2.1203 val 2.1190 (91,617 tok/s)
+  step 2500/6103 train 2.1181 val 2.0926 (91,583 tok/s)
+  step 2750/6103 train 2.0665 val 2.0687 (91,713 tok/s)
+  step 3000/6103 train 2.0430 val 2.0340 (91,710 tok/s)
+  step 3250/6103 train 2.0073 val 1.9976 (91,640 tok/s)
+  step 3500/6103 train 1.9877 val 1.9725 (91,682 tok/s)
+  step 3750/6103 train 1.9489 val 1.9374 (91,877 tok/s)
+  step 4000/6103 train 1.9010 val 1.9055 (92,000 tok/s)
+  step 4250/6103 train 1.8729 val 1.8705 (92,033 tok/s)
+  step 4500/6103 train 1.8656 val 1.8340 (92,170 tok/s)
+  step 4750/6103 train 1.8083 val 1.8028 (92,263 tok/s)
+  step 5000/6103 train 1.7779 val 1.7660 (92,305 tok/s)
+  step 5250/6103 train 1.7384 val 1.7350 (92,451 tok/s)
+  step 5500/6103 train 1.7180 val 1.7068 (92,436 tok/s)
+  step 5750/6103 train 1.6820 val 1.6827 (92,592 tok/s)
+  step 6000/6103 train 1.6745 val 1.6710 (92,606 tok/s)
+  step 6103/6103 train 1.6548 val 1.6692 (92,559 tok/s)
+[done] muon_keller_w512_lr6.250e-02_s0: final val 1.6692 in 18.0 min
+[sweep] 45/48 in 8.72 h; ~0.58 h left (rough: later runs may be wider)
+
+=== 46/48 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_keller_w512_lr1.250e-01_s0: 44.90M params (18.88M non-emb), 6103 steps x 16384 tok, device=cuda
+  step 250/6103 train 3.0382 val 2.9920 (87,524 tok/s)
+  step 500/6103 train 2.9069 val 2.8595 (89,530 tok/s)
+  step 750/6103 train 2.7633 val 2.7525 (90,560 tok/s)
+  step 1000/6103 train 2.6724 val 2.6743 (91,805 tok/s)
+  step 1250/6103 train 2.6282 val 2.5929 (92,527 tok/s)
+  step 1500/6103 train 2.5457 val 2.5329 (92,526 tok/s)
+  step 1750/6103 train 2.4962 val 2.4665 (93,236 tok/s)
+  step 2000/6103 train 2.4109 val 2.4159 (93,572 tok/s)
+  step 2250/6103 train 2.3583 val 2.3474 (93,494 tok/s)
+  step 2500/6103 train 2.3411 val 2.3173 (93,483 tok/s)
+  step 2750/6103 train 2.2765 val 2.2633 (93,656 tok/s)
+  step 3000/6103 train 2.2436 val 2.2346 (93,993 tok/s)
+  step 3250/6103 train 2.2043 val 2.1873 (94,003 tok/s)
+  step 3500/6103 train 2.1790 val 2.1615 (94,002 tok/s)
+  step 3750/6103 train 2.1323 val 2.1126 (94,209 tok/s)
+  step 4000/6103 train 2.0756 val 2.0704 (94,268 tok/s)
+  step 4250/6103 train 2.0417 val 2.0393 (94,262 tok/s)
+  step 4500/6103 train 2.0299 val 1.9919 (94,315 tok/s)
+  step 4750/6103 train 1.9664 val 1.9574 (94,276 tok/s)
+  step 5000/6103 train 1.9327 val 1.9172 (94,187 tok/s)
+  step 5250/6103 train 1.8911 val 1.8772 (94,222 tok/s)
+  step 5500/6103 train 1.8601 val 1.8467 (94,180 tok/s)
+  step 5750/6103 train 1.8238 val 1.8220 (94,133 tok/s)
+  step 6000/6103 train 1.8125 val 1.8068 (94,049 tok/s)
+  step 6103/6103 train 1.7941 val 1.8030 (93,934 tok/s)
+[done] muon_keller_w512_lr1.250e-01_s0: final val 1.8030 in 17.7 min
+[sweep] 46/48 in 9.01 h; ~0.39 h left (rough: later runs may be wider)
+
+=== 47/48 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_keller_w512_lr2.500e-01_s0: 44.90M params (18.88M non-emb), 6103 steps x 16384 tok, device=cuda
+  step 250/6103 train 3.3522 val 3.3999 (86,175 tok/s)
+  step 500/6103 train 3.7404 val 3.7267 (89,570 tok/s)
+  step 750/6103 train 3.6852 val 3.6791 (90,983 tok/s)
+  step 1000/6103 train 3.6266 val 3.5991 (91,713 tok/s)
+  step 1250/6103 train 3.6513 val 3.6143 (92,705 tok/s)
+  step 1500/6103 train 3.6060 val 3.5521 (92,711 tok/s)
+  step 1750/6103 train 3.5376 val 3.5347 (92,758 tok/s)
+  step 2000/6103 train 3.4811 val 3.4948 (92,436 tok/s)
+  step 2250/6103 train 3.4179 val 3.4157 (92,472 tok/s)
+  step 2500/6103 train 3.3556 val 3.3190 (92,504 tok/s)
+  step 2750/6103 train 3.2197 val 3.2051 (92,647 tok/s)
+  step 3000/6103 train 3.0601 val 3.0166 (92,828 tok/s)
+  step 3250/6103 train 2.8669 val 2.8307 (92,804 tok/s)
+  step 3500/6103 train 2.7304 val 2.7091 (92,818 tok/s)
+  step 3750/6103 train 2.6246 val 2.6011 (92,894 tok/s)
+  step 4000/6103 train 2.5105 val 2.4978 (92,993 tok/s)
+  step 4250/6103 train 2.4327 val 2.4146 (92,932 tok/s)
+  step 4500/6103 train 2.3754 val 2.3201 (92,967 tok/s)
+  step 4750/6103 train 2.2738 val 2.2559 (92,943 tok/s)
+  step 5000/6103 train 2.2116 val 2.1874 (92,888 tok/s)
+  step 5250/6103 train 2.1518 val 2.1356 (92,924 tok/s)
+  step 5500/6103 train 2.1018 val 2.0847 (92,956 tok/s)
+  step 5750/6103 train 2.0551 val 2.0497 (92,955 tok/s)
+  step 6000/6103 train 2.0357 val 2.0249 (92,965 tok/s)
+  step 6103/6103 train 2.0170 val 2.0243 (92,890 tok/s)
+[done] muon_keller_w512_lr2.500e-01_s0: final val 2.0243 in 17.9 min
+[sweep] 47/48 in 9.31 h; ~0.20 h left (rough: later runs may be wider)
+
+=== 48/48 ===
+[data] /home/blackpearl/wsd-replication/data
+[run] muon_keller_w512_lr5.000e-01_s0: 44.90M params (18.88M non-emb), 6103 steps x 16384 tok, device=cuda
+  step 250/6103 train 4.0321 val 4.0374 (87,691 tok/s)
+  step 500/6103 train 4.2981 val 4.2292 (91,122 tok/s)
+  step 750/6103 train 4.1581 val 4.1378 (91,766 tok/s)
+  step 1000/6103 train 4.0740 val 4.0763 (92,670 tok/s)
+  step 1250/6103 train 4.0499 val 4.0053 (92,986 tok/s)
+  step 1500/6103 train 3.9658 val 3.9517 (93,200 tok/s)
+  step 1750/6103 train 3.9317 val 3.9528 (93,573 tok/s)
+  step 2000/6103 train 3.8572 val 3.8470 (93,195 tok/s)
+  step 2250/6103 train 3.8158 val 3.8199 (93,003 tok/s)
+  step 2500/6103 train 3.7773 val 3.7629 (93,039 tok/s)
+  step 2750/6103 train 3.7189 val 3.6883 (92,889 tok/s)
+  step 3000/6103 train 3.6487 val 3.6875 (92,842 tok/s)
+  step 3250/6103 train 3.5742 val 3.5334 (92,867 tok/s)
+  step 3500/6103 train 3.4687 val 3.4401 (92,998 tok/s)
+  step 3750/6103 train 3.3148 val 3.3034 (92,990 tok/s)
+  step 4000/6103 train 3.1001 val 3.0964 (92,976 tok/s)
+  step 4250/6103 train 2.9004 val 2.8798 (93,038 tok/s)
+  step 4500/6103 train 2.7852 val 2.7233 (93,139 tok/s)
+  step 4750/6103 train 2.6366 val 2.6470 (93,161 tok/s)
+  step 5000/6103 train 2.5417 val 2.5188 (93,245 tok/s)
+  step 5250/6103 train 2.4429 val 2.4257 (93,081 tok/s)
+  step 5500/6103 train 2.3632 val 2.3303 (93,044 tok/s)
+  step 5750/6103 train 2.2937 val 2.2770 (92,918 tok/s)
+  step 6000/6103 train 2.2617 val 2.2466 (92,887 tok/s)
+  step 6103/6103 train 2.2412 val 2.2404 (92,826 tok/s)
+[done] muon_keller_w512_lr5.000e-01_s0: final val 2.2404 in 18.0 min
+[sweep] 48/48 in 9.61 h; ~0.00 h left (rough: later runs may be wider)
+
+######## 2026-12-06 15:15:17  Final analysis
+Final validation loss (mean over seeds) by learning rate:
+                   2^-11  2^-10  2^-9  2^-8  2^-7  2^-6  2^-5  2^-4  2^-3  2^-2  2^-1
+opt         width                                                                    
+adamw       64     3.134  2.771 2.552 2.436 2.406 2.391 2.492 2.594   NaN   NaN   NaN
+            128    2.542  2.253 2.132 2.087 2.078 2.077 2.269 4.310   NaN   NaN   NaN
+            256    2.078  1.939 1.872 1.846 1.859 3.767 4.067 4.513   NaN   NaN   NaN
+            384    1.903  1.809 1.766 1.771 3.246 4.027 4.190 4.584   NaN   NaN   NaN
+            512    1.814  1.741 1.724 1.800 3.599 4.094 4.332 4.623   NaN   NaN   NaN
+            768    1.701  1.671 1.701 3.526 4.147 4.281 4.500 4.839   NaN   NaN   NaN
+muon        64     3.026  2.618 2.396 2.316 2.276 2.268 2.285 2.357   NaN   NaN   NaN
+            128    2.370  2.110 2.003 1.945 1.933 1.941 1.968 2.040   NaN   NaN   NaN
+            256    1.971  1.814 1.748 1.727 1.720 1.734 1.780 2.116   NaN   NaN   NaN
+            384    1.806  1.700 1.655 1.641 1.646 1.671 1.772 2.033   NaN   NaN   NaN
+            512    1.714  1.636 1.603 1.600 1.610 1.654 1.845 3.705   NaN   NaN   NaN
+            768    1.620  1.558 1.540 1.539 1.575 1.711 3.292 4.536   NaN   NaN   NaN
+muon_keller 64       NaN    NaN   NaN 2.293 2.280 2.271 2.281 2.314 2.365 2.498 2.615
+            128      NaN    NaN   NaN 1.964 1.944 1.944 1.959 2.002 2.077 2.191 2.341
+            256      NaN    NaN   NaN 1.754 1.730 1.730 1.748 1.802 1.887 2.110 2.256
+            384      NaN    NaN   NaN 1.672 1.647 1.645 1.674 1.729 1.852 2.100 2.293
+            512      NaN    NaN   NaN 1.630 1.605 1.604 1.628 1.701 1.848 2.117 2.394
+            768      NaN    NaN   NaN 1.569 1.542 1.543 1.572 1.663 1.829 2.114 2.470 
+
+n_failed: runs above the optimal lr ending > 0.5 nats above the best loss at that width
+
+260 runs (0 diverged)
+
+        opt  width   lr_grid   lr_star  at_edge  best_loss   best_sd  n_seeds  basin_oct  n_lrs  n_diverged  n_failed  rms_per_lr  regret_transfer  regret_adamw_lr
+      adamw     64   0.01562   0.01205    False      2.391   0.01756        3       1.56      8           0         0      0.1805                0              NaN
+      adamw    128   0.01562   0.01107    False      2.077   0.01456        3      2.365      8           0         1         0.2                0              NaN
+      adamw    256  0.003906  0.004379    False      1.846  0.005684        3      1.703      8           0         3       0.212            1.921              NaN
+      adamw    384  0.001953  0.002571    False      1.766  0.004366        3      1.415      8           0         4      0.2195            2.261              NaN
+      adamw    512  0.001953  0.001569    False      1.724  0.003459        3      1.223      8           0         4      0.2184             2.37              NaN
+      adamw    768 0.0009766 0.0009761    False      1.671  0.001256        3      1.131      8           0         5      0.2201             2.61              NaN
+       muon     64   0.01562   0.01382    False      2.268  0.002123        3      2.432      8           0         0      0.1656                0                0
+       muon    128  0.007812  0.008459    False      1.933  0.002373        3      2.539      8           0         0      0.1792         0.007787         0.007787
+       muon    256  0.007812  0.006983    False       1.72  0.001054        3      2.515      8           0         0      0.1795          0.01456         0.007438
+       muon    384  0.003906  0.004613    False      1.641 0.0009659        3       2.49      8           0         0       0.179           0.0304           0.0145
+       muon    512  0.003906  0.003234    False        1.6   0.00257        3      2.557      8           0         1      0.1776          0.05331         0.002737
+       muon    768  0.003906  0.002827    False      1.539  0.001133        3      2.227      8           0         2      0.1763           0.1725          0.01895
+muon_keller     64   0.01562   0.01539    False      2.271  0.008169        3      3.392      8           0         0     0.09994                0              NaN
+muon_keller    128  0.007812   0.01095    False      1.944  0.004269        3      3.055      8           0         0     0.07858        0.0002665              NaN
+muon_keller    256   0.01562   0.01111    False       1.73  0.003185        3      2.736      8           0         1     0.05568                0              NaN
+muon_keller    384   0.01562   0.01163    False      1.645  0.001455        3      2.147      8           0         1      0.0453                0              NaN
+muon_keller    512   0.01562   0.01133    False      1.604  0.003167        3       2.27      8           0         2     0.03886                0              NaN
+muon_keller    768  0.007812    0.0108    False      1.542  0.002376        3       2.07      8           0         2      0.0306          0.00092              NaN
+
+Best-loss gap vs AdamW (negative = better than AdamW):
+        opt  width  adamw_best   best     gap
+       muon     64      2.3914 2.2677 -0.1237
+       muon    128      2.0774 1.9331 -0.1444
+       muon    256      1.8458 1.7196 -0.1262
+       muon    384      1.7659 1.6409 -0.1250
+       muon    512      1.7238 1.6004 -0.1233
+       muon    768      1.6712 1.5389 -0.1322
+muon_keller     64      2.3914 2.2711 -0.1203
+muon_keller    128      2.0774 1.9438 -0.1336
+muon_keller    256      1.8458 1.7303 -0.1155
+muon_keller    384      1.7659 1.6449 -0.1210
+muon_keller    512      1.7238 1.6038 -0.1200
+muon_keller    768      1.6712 1.5417 -0.1294
+
+Drift of optimal lr with width, slope of log2(lr*) on log2(width) (0 = transfers):
+  adamw        -1.082 +/- 0.130 (SE)
+  muon         -0.647 +/- 0.059 (SE)
+  muon_keller  -0.105 +/- 0.050 (SE)
+
+tables -> analysis/, figures -> figures/
+Final validation loss (mean over seeds) by learning rate:
+                   2^-8  2^-7  2^-6  2^-5  2^-4  2^-3  2^-2  2^-1
+opt         width                                                
+muon_keller 128   1.987 1.954 1.943 1.960 2.008 2.128 2.290 2.437
+            256   1.756 1.731 1.730 1.759 1.823 1.915 2.142 2.330
+            384   1.672 1.646 1.646 1.672 1.729 1.852 2.102 2.298
+            512   1.623 1.593 1.599 1.623 1.687 1.822 2.073 2.305 
+
+n_failed: runs above the optimal lr ending > 0.5 nats above the best loss at that width
+
+32 runs (0 diverged)
+
+        opt  width  lr_grid  lr_star  at_edge  best_loss  best_sd  n_seeds  basin_oct  n_lrs  n_diverged  n_failed  rms_per_lr  regret_transfer  regret_adamw_lr
+muon_keller    128  0.01562  0.01462    False      1.943      NaN        1      2.289      8           0         0     0.07815                0              NaN
+muon_keller    256  0.01562  0.01132    False       1.73      NaN        1      2.256      8           0         1     0.05578                0              NaN
+muon_keller    384  0.01562  0.01111    False      1.646      NaN        1      2.248      8           0         1      0.0453                0              NaN
+muon_keller    512 0.007812 0.009905    False      1.593      NaN        1       1.95      8           0         1     0.03857         0.005601              NaN
+
+Best-loss gap vs AdamW (negative = better than AdamW):
+  (none)
+
+Drift of optimal lr with width, slope of log2(lr*) on log2(width) (0 = transfers):
+  muon_keller  -0.266 +/- 0.046 (SE)
+
+tables -> analysis_keller_fixed_emb/, figures -> figures_keller_fixed_emb/
+ tokens_M         opt  width  lr_grid  lr_star  at_edge  best_loss  basin_oct  n_failed
+       25       adamw    128 0.007812 0.005678    False      2.322     0.6668         3
+       50       adamw    128  0.01562  0.01107    False      2.077      2.365         1
+      100       adamw    128 0.003906  0.00382    False      1.947      2.035         1
+       25       adamw    512 0.001953  0.00142    False      1.942     0.5902         5
+       50       adamw    512 0.001953 0.001569    False      1.724      1.223         4
+      100       adamw    512 0.001953 0.001995    False      1.574      2.082         4
+       25        muon    128  0.01562  0.01574    False      2.031      2.423         0
+       50        muon    128 0.007812 0.008459    False      1.933      2.539         0
+      100        muon    128 0.003906 0.005348    False       1.87      2.514         0
+       25        muon    512 0.003906  0.00328    False      1.747      1.927         1
+       50        muon    512 0.003906 0.003234    False        1.6      2.557         1
+      100        muon    512 0.003906 0.003202    False      1.505      2.897         1
+       25 muon_keller    128  0.01562   0.0213    False      2.033      2.994         0
+       50 muon_keller    128 0.007812  0.01095    False      1.944      3.055         0
+      100 muon_keller    128 0.007812 0.006508    False      1.888      2.203         0
+       25 muon_keller    512  0.01562  0.02026    False      1.733      2.439         2
+       50 muon_keller    512  0.01562  0.01133    False      1.604       2.27         2
+      100 muon_keller    512 0.007812 0.006532    False      1.511      1.663         2
+
+Slope of log2(lr*) on log2(tokens), per arm and width:
+  adamw        d=128: -0.286
+  adamw        d=512: +0.246
+  muon         d=128: -0.779
+  muon         d=512: -0.017
+  muon_keller  d=128: -0.855
+  muon_keller  d=512: -0.817
+
+-> analysis/tokens.csv, figures/fig5_lr_star_vs_tokens.png
+
+######## 2026-12-06 15:15:22  done
